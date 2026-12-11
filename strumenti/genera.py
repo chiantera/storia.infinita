@@ -146,6 +146,8 @@ PAGINE = [
      "Il romanzo da cui è tratto il film: i 26 capitoli dalla A alla Z, la seconda parte che il film non racconta, i desideri di Bastiano, l'autore."),
     ("atlante-libro.html", "libro", "Atlante di Fantàsia nel romanzo",
      "Una mappa immaginaria di Fantàsia che cambia capitolo per capitolo: il viaggio di Atreiu, l'avanzata del Nulla, la nuova Fantàsia di Bastiano."),
+    ("temi-libro.html", "libro", "Temi e simboli del romanzo",
+     "AURYN e «Fa' ciò che vuoi», i due inchiostri, il Nulla e la menzogna, la memoria, il padre nel ghiaccio: i temi del romanzo di Michael Ende."),
     ("personaggi-libro.html", "libro", "I personaggi del romanzo",
      "I personaggi del romanzo di Michael Ende con i nomi della traduzione italiana: Bastiano, Atreiu, Fùcur, l'Infanta Imperatrice, Xayide, il Vecchio della Montagna Vagante."),
     ("desideri.html", "libro", "La via dei desideri",
