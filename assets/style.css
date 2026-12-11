@@ -730,3 +730,11 @@ details.domande li { margin-bottom: 0.4rem; }
 }
 .scheda .voce { font-size: 0.92rem; color: var(--tenue); margin: -0.3rem 0 0.5rem; }
 .scheda .voce b { font-weight: 400; color: var(--inchiostro); }
+
+/* tabella del cast */
+.confronto.cast td.libro { color: var(--tenue); font-style: italic; }
+@media (max-width: 40rem) {
+  .confronto.cast tbody th { font-style: normal; color: var(--inchiostro); }
+  .confronto.cast td.film::before { content: "Interprete: "; }
+  .confronto.cast td.libro::before { content: "Voce italiana: "; font-style: normal; }
+}
