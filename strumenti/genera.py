@@ -16,7 +16,7 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 SORGENTI = RADICE / "sorgenti"
-VERSIONE = "3"  # da aumentare quando cambiano style.css o storia.js
+VERSIONE = "4"  # da aumentare quando cambiano style.css o storia.js
 
 TITOLO_SITO = "La storia infinita"
 

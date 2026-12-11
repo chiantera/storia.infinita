@@ -721,7 +721,7 @@ details.domande li { margin-bottom: 0.4rem; }
 .confronto td.libro { color: var(--verde); }
 .tabella-scorre { overflow-x: auto; }
 @media (max-width: 40rem) {
-  .confronto, .confronto tbody, .confronto tr, .confronto td, .confronto th { display: block; width: auto; }
+  .confronto, .confronto tbody, .confronto tr, .confronto td, .confronto th, .confronto tbody th { display: block; width: auto; }
   .confronto thead { display: none; }
   .confronto tr { padding: 0.6rem 0; border-bottom: 1px solid var(--riga); }
   .confronto th, .confronto td { border: 0; padding: 0.15rem 0; }
