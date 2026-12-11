@@ -83,29 +83,71 @@ CAPITOLI = [
 ]
 
 SEZIONI = [
-    ("capitoli/index.html", "Capitoli", "capitoli"),
+    ("scene/index.html", "Le scene", "scene"),
     ("personaggi.html", "Personaggi", "personaggi"),
-    ("atlante.html", "Atlante", "atlante"),
-    ("desideri.html", "Desideri", "desideri"),
+    ("atlante.html", "Fantàsia", "atlante"),
     ("temi.html", "Temi", "temi"),
-    ("ende.html", "Michael Ende", "ende"),
+    ("film-e-libro.html", "Film e libro", "confronto"),
+    ("dietro-le-quinte.html", "Dietro le quinte", "quinte"),
     ("eredita.html", "Eredità", "eredita"),
+    ("libro.html", "Il libro", "libro"),
 ]
+
+# --------------------------------------------------------------------------
+# Le scene del film (1984). mondi come per i capitoli: s = mondo reale, f = Fantàsia.
+# --------------------------------------------------------------------------
+SCENE = [
+    ("01", "Il sogno e i bulli", "s4",
+     "Bastian ha perso la madre. Il padre gli chiede di tenere i piedi per terra; i bulli lo buttano in un cassonetto."),
+    ("02", "La libreria di Coreander", "s4",
+     "Un vecchio libraio, un libro «non sicuro», e un ragazzo che lo porta via."),
+    ("03", "La soffitta", "s3 f1",
+     "Bastian salta il compito di matematica, sale in soffitta e apre La storia infinita."),
+    ("04", "I messaggeri", "f3 s1",
+     "Mordiroccia, Teeny Weeny e il piccolo cavaliere del pipistrello: il Nulla avanza."),
+    ("05", "La Torre d'Avorio", "f3 s1",
+     "L'Imperatrice Bambina è malata. Cairon affida Auryn a un ragazzo: Atreyu."),
+    ("06", "Le Paludi della Tristezza", "f3 s1",
+     "Artax si ferma e sprofonda. La scena che una generazione non ha più dimenticato."),
+    ("07", "Morla", "f4",
+     "La vecchia tartaruga che starnutisce e non si interessa più di niente."),
+    ("08", "Falkor, Engywook e Urgl", "f4",
+     "Il drago della fortuna salva Atreyu. Due gnomi lo curano e gli spiegano le porte."),
+    ("09", "Le porte dell'Oracolo del Sud", "f3 s1",
+     "Le sfingi, lo Specchio Magico, l'Oracolo. Nello specchio, Atreyu vede Bastian."),
+    ("10", "Il volo e la caduta", "f3 s1",
+     "Il Nulla scaraventa Atreyu giù da Falkor. Auryn è perduto, Atreyu è solo."),
+    ("11", "Gmork", "f4",
+     "Tra le rovine, il lupo spiega che cos'è il Nulla. Poi attacca."),
+    ("12", "Alla Torre, tra i frammenti", "f2 s2",
+     "Atreyu crede di aver fallito. L'Imperatrice sa che il ragazzo umano li sta guardando."),
+    ("13", "Il nome", "s3 f1",
+     "Alla finestra della soffitta, nel temporale, Bastian grida il nuovo nome."),
+    ("14", "Un granello di sabbia", "f2 s2",
+     "Fantàsia rinasce dai desideri di Bastian. E Falkor vola nel mondo reale."),
+]
+
 
 PAGINE = [
     # file, sezione, titolo della pagina, descrizione
-    ("personaggi.html", "personaggi", "I personaggi",
-     "I personaggi della Storia infinita di Michael Ende: Bastiano, Atreiu, Fùcur, l'Infanta Imperatrice e tutte le creature di Fantàsia, con i capitoli in cui compaiono."),
+    ("personaggi.html", "personaggi", "I personaggi del film",
+     "I personaggi della Storia infinita di Wolfgang Petersen (1984): Bastian, Atreyu, Falkor, l'Imperatrice Bambina, Gmork, Morla, con interpreti, doppiatori italiani e nomi del romanzo."),
     ("atlante.html", "atlante", "Atlante di Fantàsia",
-     "Una mappa immaginaria di Fantàsia, che cambia capitolo per capitolo: il viaggio di Atreiu, l'avanzata del Nulla, il mondo nuovo creato dai desideri di Bastiano."),
-    ("desideri.html", "desideri", "La via dei desideri",
-     "Ogni desiderio di Bastiano in Fantàsia costa un ricordo del mondo degli uomini: i desideri, uno per uno, e i ricordi che si portano via."),
+     "Una mappa immaginaria di Fantàsia che cambia scena per scena: il viaggio di Atreyu nel film, l'avanzata del Nulla, il granello di sabbia."),
     ("temi.html", "temi", "Temi e simboli",
-     "AURYN e il «Fa' ciò che vuoi», il Nulla e la menzogna, il libro nel libro, i nomi, la memoria, il padre: i temi della Storia infinita."),
-    ("ende.html", "ende", "Michael Ende",
+     "Il Nulla e la perdita dei sogni, Auryn, il lettore che entra nella storia, il lutto di Bastian, il desiderio: i temi della Storia infinita, nel film e nel libro."),
+    ("film-e-libro.html", "confronto", "Film e libro",
+     "Che cosa cambia tra il film del 1984 e il romanzo di Michael Ende: la metà mancante, i nomi, Gmork, l'Oracolo, il finale, e perché Ende fece causa."),
+    ("dietro-le-quinte.html", "quinte", "Dietro le quinte",
+     "Come è stato fatto La storia infinita (1984): Wolfgang Petersen, i Bavaria Studios, Falkor e le creature meccaniche, la musica di Doldinger e Moroder, il cast."),
+    ("eredita.html", "eredita", "Eredità e culto",
+     "Il successo del film, la canzone di Limahl, i seguiti del 1990 e del 1994, Stranger Things, e il culto di una generazione."),
+    ("libro.html", "libro", "Il libro di Michael Ende",
+     "Il romanzo da cui è tratto il film: i 26 capitoli dalla A alla Z, la seconda parte che il film non racconta, i desideri di Bastiano, l'autore."),
+    ("desideri.html", "libro", "La via dei desideri",
+     "Nel romanzo ogni desiderio di Bastiano in Fantàsia costa un ricordo del mondo degli uomini: i desideri, uno per uno, e i ricordi che si portano via."),
+    ("ende.html", "libro", "Michael Ende",
      "La vita di Michael Ende, gli anni italiani a Genzano di Roma, come nacque La storia infinita e la sua prima edizione a due colori."),
-    ("eredita.html", "eredita", "Eredità e adattamenti",
-     "Il successo della Storia infinita, il film del 1984 e la lite con Ende, i seguiti, la canzone, la formula «questa è un'altra storia»."),
 ]
 
 
@@ -428,8 +470,8 @@ def pagina(*, percorso: str, titolo: str, descrizione: str, corpo: str, sezione:
 
 <footer class="piede">
   <p class="formula">Ma questa è un'altra storia, e si dovrà raccontare un'altra volta.</p>
-  <p>Guida in italiano alla <cite>Storia infinita</cite> di Michael Ende (<cite lang="de">Die unendliche Geschichte</cite>, 1979).</p>
-  <p>Testi originali di questo sito. Le brevi citazioni del romanzo sono riportate a scopo di commento; i nomi seguono la traduzione italiana di Amina Pandolfi.</p>
+  <p>Guida in italiano alla <cite>Storia infinita</cite>, il film di Wolfgang Petersen (1984), e al romanzo di Michael Ende da cui è tratto (1979).</p>
+  <p>Testi e disegni originali di questo sito, che non riproduce immagini del film. Le brevi citazioni sono riportate a scopo di commento.</p>
   <p><a href="#inizio">Torna all'inizio della pagina</a></p>
 </footer>
 <script src="{su}assets/storia.js?v={VERSIONE}" defer></script>
@@ -516,6 +558,7 @@ def rimandi(lettere, su=""):
 
 def sostituisci(testo, su=""):
     testo = testo.replace("{{ALFABETO}}", griglia_alfabeto(su))
+    testo = testo.replace("{{SCENE}}", griglia_scene(su))
     testo = testo.replace("{{AURYN}}", auryn())
     testo = testo.replace("{{ATLANTE}}", atlante(su))
     testo = testo.replace("{{LUOGHI}}", elenco_luoghi(su))
@@ -597,7 +640,7 @@ def genera_capitoli():
         desc = f"{h1}. {riga} Riassunto e analisi del capitolo della Storia infinita di Michael Ende."
         fatti.append(scrivi(f"capitoli/{slug}.html", pagina(
             percorso=f"capitoli/{slug}.html", titolo=h1, descrizione=desc,
-            corpo=corpo, sezione="capitoli")))
+            corpo=corpo, sezione="libro")))
     return fatti
 
 
@@ -628,19 +671,22 @@ def genera_indice_capitoli():
     return scrivi("capitoli/index.html", pagina(
         percorso="capitoli/index.html", titolo="I capitoli",
         descrizione="I ventisei capitoli della Storia infinita di Michael Ende, dalla A alla Z: riassunto e analisi di ognuno.",
-        corpo=corpo, sezione="capitoli"))
+        corpo=corpo, sezione="libro"))
 
 
 def genera_pagine():
     fatti = []
     for nome, sezione, titolo, descrizione in PAGINE:
+        if not (SORGENTI / "pagine" / nome).exists():
+            print(f"  (manca ancora sorgenti/pagine/{nome})")
+            continue
         corpo = sostituisci(leggi(f"pagine/{nome}"))
         fatti.append(scrivi(nome, pagina(percorso=nome, titolo=titolo, descrizione=descrizione,
                                          corpo=corpo, sezione=sezione)))
     corpo = sostituisci(leggi("pagine/index.html"))
     fatti.append(scrivi("index.html", pagina(
         percorso="index.html", titolo=TITOLO_SITO,
-        descrizione="Una guida in italiano alla Storia infinita di Michael Ende: i ventisei capitoli dalla A alla Z, i personaggi, l'atlante di Fantàsia, la via dei desideri, i temi.",
+        descrizione="Una guida in italiano alla Storia infinita, il film di Wolfgang Petersen (1984) dal romanzo di Michael Ende: le scene, i personaggi, Fantàsia, i temi, il confronto con il libro, il dietro le quinte.",
         corpo=corpo)))
     corpo = sostituisci(leggi("pagine/404.html"))
     pagina404 = pagina(percorso="404.html", titolo="Pagina inghiottita dal Nulla",
@@ -651,6 +697,97 @@ def genera_pagine():
     return fatti
 
 
+# --------------------------------------------------------------------------
+# Le scene del film
+# --------------------------------------------------------------------------
+def fotogramma(numero, classe=""):
+    fori = "".join(f'<rect x="{6 + i * 16}" y="4" width="8" height="6" rx="1.5"/>'
+                   f'<rect x="{6 + i * 16}" y="90" width="8" height="6" rx="1.5"/>' for i in range(6))
+    return (f'<div class="fotogramma {classe}" aria-hidden="true">'
+            f'<svg viewBox="0 0 100 100"><rect x="1" y="1" width="98" height="98" rx="4" class="pellicola"/>'
+            f'<g class="fori">{fori}</g><rect x="8" y="16" width="84" height="68" rx="2" class="quadro"/></svg>'
+            f'<span>{int(numero)}</span></div>')
+
+
+def pellicola(corrente, su=""):
+    voci = []
+    for slug, titolo, mondi, _ in SCENE:
+        att = ' aria-current="page"' if slug == corrente else ""
+        tipo = "s" if mondi.startswith("s") else "f"
+        voci.append(f'<li><a class="{tipo}" href="{su}scene/{slug}.html"{att} title="Scena {int(slug)}: {html.escape(titolo)}">'
+                    f'<span aria-hidden="true">{int(slug)}</span><span class="sr">Scena {int(slug)}: {html.escape(titolo)}</span></a></li>')
+    return '<nav aria-label="Scene"><ol class="striscia pellicola-nav">' + "".join(voci) + "</ol></nav>"
+
+
+def griglia_scene(su=""):
+    righe = ['<ol class="scene-griglia">']
+    for slug, titolo, mondi, riga in SCENE:
+        righe.append(f'<li><a href="{su}scene/{slug}.html"><span class="n">{int(slug)}</span>'
+                     f'<span class="titolo">{html.escape(titolo)}</span>'
+                     f'<span class="riga">{html.escape(riga)}</span>{inchiostri(mondi)}'
+                     f'<span class="sr"> — {descrivi_mondi(mondi).replace("soffitta", "mondo reale").replace("degli uomini", "reale")}</span></a></li>')
+    righe.append("</ol>")
+    righe.append('<p class="legenda"><span class="l-s">rosso: il mondo reale</span>'
+                 '<span class="l-f">verde: Fantàsia</span></p>')
+    return "\n".join(righe)
+
+
+def genera_scene():
+    fatti = []
+    for i, (slug, titolo, mondi, riga) in enumerate(SCENE):
+        frammento = sostituisci(leggi(f"scene/{slug}.html"), "../")
+        classe = "rosso" if mondi.startswith("s") else ""
+        due = len({p[0] for p in mondi.split()}) > 1
+        filtro = ""
+        if due:
+            filtro = ('<div class="filtro-mondi" role="group" aria-label="Evidenzia un mondo" hidden>'
+                      '<span>Evidenzia:</span>'
+                      '<button type="button" data-mondo="entrambi" aria-pressed="true">entrambi i mondi</button>'
+                      '<button type="button" data-mondo="fantasia" aria-pressed="false">solo Fantàsia</button>'
+                      '<button type="button" data-mondo="soffitta" aria-pressed="false">solo il mondo reale</button>'
+                      '</div>')
+        if i > 0:
+            p = SCENE[i - 1]
+            a_prec = f'<a href="{p[0]}.html"><small>← Scena {int(p[0])}</small><span>{html.escape(p[1])}</span></a>'
+        else:
+            a_prec = '<a href="index.html"><small>← Tutte le scene</small><span>Il film in quattordici scene</span></a>'
+        if i + 1 < len(SCENE):
+            n = SCENE[i + 1]
+            a_succ = f'<a class="succ" href="{n[0]}.html"><small>Scena {int(n[0])} →</small><span>{html.escape(n[1])}</span></a>'
+        else:
+            a_succ = ('<a class="succ" href="../film-e-libro.html"><small>E dopo? →</small>'
+                      '<span>La metà che il film non racconta</span></a>')
+        corpo = f"""  {pellicola(slug, "../")}
+  <article class="capitolo scena">
+    <div class="intestazione">{fotogramma(slug, classe)}<div>
+      <p class="occhiello">Scena {int(slug)} di {len(SCENE)} · il film del 1984</p>
+      <h1>{html.escape(titolo)}</h1></div></div>
+    <p class="sommario">{html.escape(riga)}</p>
+    {filtro}
+{frammento}
+  </article>
+  <nav class="avanti-indietro" aria-label="Scena precedente e successiva">
+    {a_prec}
+    {a_succ}
+  </nav>"""
+        desc = f"Scena {int(slug)}: {titolo}. {riga} La storia infinita, il film di Wolfgang Petersen (1984), scena per scena."
+        fatti.append(scrivi(f"scene/{slug}.html", pagina(
+            percorso=f"scene/{slug}.html", titolo=f"Scena {int(slug)}: {titolo}",
+            descrizione=desc, corpo=corpo, sezione="scene")))
+    corpo = f"""  <h1>Il film, scena per scena</h1>
+  <p class="sommario">Novantaquattro minuti, quattordici momenti. Il racconto segue il montaggio del
+  film: Bastian nella soffitta in rosso, Fantàsia in verde, come i due inchiostri del romanzo.</p>
+  <div class="largo">{griglia_scene("../")}</div>
+  <p class="nota">Le scene sono raggruppate per comodità di lettura e non corrispondono ai capitoli del
+  libro né a una suddivisione ufficiale del film. I nomi sono quelli dell'edizione italiana del film,
+  che a differenza della traduzione del romanzo mantenne quasi sempre i nomi originali.</p>"""
+    fatti.append(scrivi("scene/index.html", pagina(
+        percorso="scene/index.html", titolo="Il film, scena per scena",
+        descrizione="La storia infinita (1984) di Wolfgang Petersen raccontata in quattordici scene: riassunto, analisi, differenze con il libro.",
+        corpo=corpo, sezione="scene")))
+    return fatti
+
+
 if __name__ == "__main__":
-    tutti = genera_capitoli() + [genera_indice_capitoli()] + genera_pagine()
+    tutti = genera_scene() + genera_capitoli() + [genera_indice_capitoli()] + genera_pagine()
     print(f"{len(tutti)} pagine generate")
