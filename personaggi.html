@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4efe3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111816" media="(prefers-color-scheme: dark)">
-<title>I personaggi del film — La storia infinita</title>
-<meta name="description" content="I personaggi della Storia infinita di Wolfgang Petersen (1984): Bastian, Atreyu, Falkor, l&#x27;Imperatrice Bambina, Gmork, Morla, con interpreti, doppiatori italiani e nomi del romanzo.">
-<meta property="og:title" content="I personaggi del film — La storia infinita">
-<meta property="og:description" content="I personaggi della Storia infinita di Wolfgang Petersen (1984): Bastian, Atreyu, Falkor, l&#x27;Imperatrice Bambina, Gmork, Morla, con interpreti, doppiatori italiani e nomi del romanzo.">
+<title>I personaggi — La storia infinita</title>
+<meta name="description" content="I personaggi della Storia infinita di Michael Ende: Bastiano, Atreiu, Fùcur, l&#x27;Infanta Imperatrice e tutte le creature di Fantàsia, con i capitoli in cui compaiono.">
+<meta property="og:title" content="I personaggi — La storia infinita">
+<meta property="og:description" content="I personaggi della Storia infinita di Michael Ende: Bastiano, Atreiu, Fùcur, l&#x27;Infanta Imperatrice e tutte le creature di Fantàsia, con i capitoli in cui compaiono.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke-width='4.5' stroke-linecap='round'%3E%3Cpath d='M16 4.5a11.5 9 0 0 1 0 23' stroke='%239c2a23'/%3E%3Cpath d='M16 27.5a11.5 9 0 0 1 0-23' stroke='%231b6a5e'/%3E%3C/g%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="assets/fonts/alegreya-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <a class="salta" href="#testo">Vai al testo</a>
@@ -27,253 +27,314 @@
   </div>
   <nav aria-label="Sezioni del sito">
     <ul>
-      <li><a href="scene/index.html">Le scene</a></li>
+      <li><a href="capitoli/index.html">Capitoli</a></li>
       <li><a href="personaggi.html" aria-current="true">Personaggi</a></li>
-      <li><a href="atlante.html">Fantàsia</a></li>
+      <li><a href="atlante.html">Atlante</a></li>
+      <li><a href="desideri.html">Desideri</a></li>
       <li><a href="temi.html">Temi</a></li>
-      <li><a href="film-e-libro.html">Film e libro</a></li>
-      <li><a href="dietro-le-quinte.html">Dietro le quinte</a></li>
+      <li><a href="ende.html">Michael Ende</a></li>
       <li><a href="eredita.html">Eredità</a></li>
-      <li><a href="libro.html">Il libro</a></li>
     </ul>
   </nav>
 </header>
 
 <main id="testo">
 <h1>I personaggi</h1>
-  <p class="sommario">Fantàsia è popolata da migliaia di creature, e il film ne mostra una folla
-  in pochi minuti, nella sala del trono della Torre d'Avorio. Queste sono quelle che contano per
-  la storia. Le schede con il filetto rosso appartengono al mondo reale, quelle con il filetto
-  verde a Fantàsia. Sotto il nome trovi chi le interpreta, chi le doppia in italiano, e come si
-  chiamano nel romanzo.</p>
+  <p class="sommario">Fantàsia è popolata da migliaia di creature, e ogni creatura, dice
+  l'Infanta, ha diritto di esistere. Queste sono quelle che contano per la storia. Le schede
+  con il filetto rosso appartengono al mondo degli uomini, quelle con il filetto verde a Fantàsia.</p>
 
   <div class="cerca" hidden>
-    <input type="search" placeholder="Cerca un nome, un attore, una parola…" aria-label="Cerca tra i personaggi">
+    <input type="search" placeholder="Cerca un nome, un luogo, una parola…" aria-label="Cerca tra i personaggi">
     <div class="pulsanti" role="group" aria-label="Mostra un gruppo">
       <button type="button" data-gruppo="tutti" aria-pressed="true">Tutti</button>
-      <button type="button" data-gruppo="reale" aria-pressed="false">Mondo reale</button>
-      <button type="button" data-gruppo="torre" aria-pressed="false">La Torre d'Avorio</button>
-      <button type="button" data-gruppo="viaggio" aria-pressed="false">Il viaggio di Atreyu</button>
-      <button type="button" data-gruppo="ombre" aria-pressed="false">Il Nulla e le prove</button>
+      <button type="button" data-gruppo="uomini" aria-pressed="false">Uomini</button>
+      <button type="button" data-gruppo="ricerca" aria-pressed="false">La Grande Ricerca</button>
+      <button type="button" data-gruppo="viaggio" aria-pressed="false">Il viaggio di Bastiano</button>
+      <button type="button" data-gruppo="popoli" aria-pressed="false">Popoli</button>
     </div>
   </div>
   <p class="nessuno" hidden>Nessun personaggio corrisponde. Forse è finito nel Nulla.</p>
 
-  <section class="gruppo-personaggi largo" id="reale" aria-labelledby="t-reale">
-    <h2 id="t-reale">Nel mondo reale</h2>
+  <section class="gruppo-personaggi largo" id="uomini" aria-labelledby="t-uomini">
+    <h2 id="t-uomini">Nel mondo degli uomini</h2>
     <ul class="schede">
-      <li class="scheda umano" id="bastian">
-        <h3>Bastian</h3>
-        <p class="voce"><b>Barret Oliver</b> · voce italiana di Ilaria Stagni</p>
-        <p class="orig">Nel libro: Bastiano Baldassarre Bucci</p>
-        <p>Il lettore. Un ragazzino che ha perso da poco la madre, che sogna a occhi aperti invece
-        di studiare e che i bulli buttano nei cassonetti. Per tutto il film non fa quasi nulla, se
-        non leggere: ride, piange, ha paura, grida. Ma è lui, alla fine, l'unico che può salvare
-        Fantàsia.</p>
-        <span class="cap scn">Scene: <a href="scene/01.html" title="Scena 1: Il sogno e i bulli">1</a> <a href="scene/02.html" title="Scena 2: La libreria di Coreander">2</a> <a href="scene/03.html" title="Scena 3: La soffitta">3</a> <a href="scene/04.html" title="Scena 4: I messaggeri">4</a> <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/06.html" title="Scena 6: Le Paludi della Tristezza">6</a> <a href="scene/07.html" title="Scena 7: Morla">7</a> <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a> <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a> <a href="scene/10.html" title="Scena 10: Il volo e la caduta">10</a> <a href="scene/11.html" title="Scena 11: Gmork">11</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a> <a href="scene/13.html" title="Scena 13: Il nome">13</a> <a href="scene/14.html" title="Scena 14: Un granello di sabbia">14</a></span>
+      <li class="scheda umano" id="bastiano">
+        <h3>Bastiano Baldassarre Bucci</h3>
+        <p class="orig">Bastian Balthasar Bux</p>
+        <p>Il lettore. Un ragazzino grasso, goffo, deriso dai compagni, che ha perso la madre e
+        vive con un padre chiuso nel dolore. Sa fare una cosa sola: inventare storie. Ruba il libro,
+        lo legge in soffitta, salva Fantàsia dando un nome all'Infanta e poi rischia di perdersi
+        dentro i propri desideri. Torna a casa uguale fuori e cambiato dentro.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/introduzione.html" title="Introduzione">✦</a> <a href="capitoli/a.html" title="Capitolo I: Fantàsia in pericolo">A</a> <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a> <a href="capitoli/c.html" title="Capitolo III: La vecchissima Morla">C</a> <a href="capitoli/d.html" title="Capitolo IV: Ygramul, Le Molte">D</a> <a href="capitoli/e.html" title="Capitolo V: I Bisolitari">E</a> <a href="capitoli/f.html" title="Capitolo VI: Le tre Porte Magiche">F</a> <a href="capitoli/g.html" title="Capitolo VII: La Voce del Silenzio">G</a> <a href="capitoli/h.html" title="Capitolo VIII: Il Paese della Mala Genìa">H</a> <a href="capitoli/i.html" title="Capitolo IX: La città dei fantasmi">I</a> <a href="capitoli/j.html" title="Capitolo X: Il volo verso la Torre d&#x27;Avorio">J</a> <a href="capitoli/k.html" title="Capitolo XI: L&#x27;Infanta Imperatrice">K</a> <a href="capitoli/l.html" title="Capitolo XII: Il Vecchio della Montagna Vagante">L</a> <a href="capitoli/m.html" title="Capitolo XIII: Perelun, il Bosco Notturno">M</a> <a href="capitoli/n.html" title="Capitolo XIV: Goab, il Deserto Colorato">N</a> <a href="capitoli/o.html" title="Capitolo XV: Graogramàn la Morte Multicolore">O</a> <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a> <a href="capitoli/q.html" title="Capitolo XVII: Un drago per l&#x27;Eroe Inrico">Q</a> <a href="capitoli/r.html" title="Capitolo XVIII: Gli Acharai">R</a> <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a> <a href="capitoli/t.html" title="Capitolo XX: La Mano che vede">T</a> <a href="capitoli/u.html" title="Capitolo XXI: Il Monastero delle Stelle">U</a> <a href="capitoli/v.html" title="Capitolo XXII: La battaglia della Torre d&#x27;Avorio">V</a> <a href="capitoli/w.html" title="Capitolo XXIII: La Città degli Imperatori">W</a> <a href="capitoli/x.html" title="Capitolo XXIV: Donna Aiuola">X</a> <a href="capitoli/y.html" title="Capitolo XXV: La Miniera delle Immagini">Y</a> <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></p>
+      </li>
+      <li class="scheda umano" id="coriandoli">
+        <h3>Carlo Corrado Coriandoli</h3>
+        <p class="orig">Karl Konrad Koreander</p>
+        <p>Il libraio antiquario, scorbutico e malinconico, che non ama i bambini. È lui a dire
+        che quel libro «non fa per» Bastiano, e forse è il modo migliore per farglielo rubare.
+        Nell'ultimo capitolo si scopre che a Fantàsia c'è stato anche lui.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/introduzione.html" title="Introduzione">✦</a> <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></p>
       </li>
       <li class="scheda umano" id="padre">
-        <h3>Il padre di Bastian</h3>
-        <p class="voce"><b>Gerald McRaney</b></p>
-        <p class="orig">Nel libro: il signor Bucci, quasi assente</p>
-        <p>Compare solo nella prima scena, a colazione. Vuole bene al figlio ma non sa parlargli:
-        gli dice di smettere di sognare e di tenere i piedi per terra, proprio il consiglio che il
-        film intero contraddice. La sua tristezza è quella che il Nulla, in Fantàsia, rende visibile.</p>
-        <span class="cap scn">Scene: <a href="scene/01.html" title="Scena 1: Il sogno e i bulli">1</a></span>
-      </li>
-      <li class="scheda umano" id="coreander">
-        <h3>Coreander</h3>
-        <p class="voce"><b>Thomas Hill</b></p>
-        <p class="orig">Nel libro: Carlo Corrado Coriandoli</p>
-        <p>Il libraio burbero che non ama i bambini e i loro libri «sicuri». Dice a Bastian che
-        quel volume non fa per lui, e così glielo rende irresistibile. Nel film non lo rivediamo
-        più: nel romanzo è lui a chiudere la storia, perché a Fantàsia c'è stato anche lui.</p>
-        <span class="cap scn">Scene: <a href="scene/02.html" title="Scena 2: La libreria di Coreander">2</a></span>
-      </li>
-      <li class="scheda umano" id="bulli">
-        <h3>I bulli</h3>
-        <p class="orig">Nel libro: compagni di scuola, appena accennati</p>
-        <p>Tre ragazzi più grandi che inseguono Bastian fino alla libreria. Il film li fa tornare
-        nell'ultima scena, inseguiti da Falkor fino a finire dentro un cassonetto: è la vendetta
-        che il romanzo non concede, e che molti spettatori ricordano con più affetto di tutto il resto.</p>
-        <span class="cap scn">Scene: <a href="scene/01.html" title="Scena 1: Il sogno e i bulli">1</a> <a href="scene/14.html" title="Scena 14: Un granello di sabbia">14</a></span>
+        <h3>Il padre di Bastiano</h3>
+        <p class="orig">senza nome, nel romanzo</p>
+        <p>Dopo la morte della moglie si è chiuso in se stesso e nel lavoro, e non riesce più a
+        vedere il figlio. Non compare quasi mai, ma è la meta segreta di tutto il viaggio: è lui
+        l'uomo imprigionato nel ghiaccio che Bastiano trova nella Miniera delle Immagini.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/introduzione.html" title="Introduzione">✦</a> <a href="capitoli/y.html" title="Capitolo XXV: La Miniera delle Immagini">Y</a> <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></p>
       </li>
     </ul>
   </section>
 
-  <section class="gruppo-personaggi largo" id="torre" aria-labelledby="t-torre">
-    <h2 id="t-torre">La Torre d'Avorio</h2>
+  <section class="gruppo-personaggi largo" id="ricerca" aria-labelledby="t-ricerca">
+    <h2 id="t-ricerca">La Grande Ricerca</h2>
     <ul class="schede">
-      <li class="scheda" id="imperatrice">
-        <h3>L'Imperatrice Bambina</h3>
-        <p class="voce"><b>Tami Stronach</b> · voce italiana di Georgia Lepore</p>
-        <p class="orig">Nel libro: l'Infanta Imperatrice</p>
-        <p>Non governa, non giudica, non comanda: è il centro di Fantàsia, e tutto esiste perché
-        esiste lei. Il film la mostra quasi solo alla fine, vestita di bianco in un fiore di vetro,
-        ed è lei a rompere la quarta parete chiamando Bastian per nome.</p>
-        <span class="cap scn">Scene: <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a> <a href="scene/13.html" title="Scena 13: Il nome">13</a> <a href="scene/14.html" title="Scena 14: Un granello di sabbia">14</a></span>
+      <li class="scheda" id="atreiu">
+        <h3>Atreiu</h3>
+        <p class="orig">Atréju</p>
+        <p>Un ragazzo dei Pelleverde, il popolo di cacciatori del Mare Erboso. Il nome vuol dire
+        «figlio di tutti»: orfano, è stato cresciuto da tutta la tribù. Coraggioso, leale,
+        capace di non uccidere. Nella prima parte è l'eroe della Grande Ricerca; nella seconda
+        l'amico che cerca di salvare Bastiano da se stesso, e che alla fine gli restituisce il nome.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a> <a href="capitoli/c.html" title="Capitolo III: La vecchissima Morla">C</a> <a href="capitoli/d.html" title="Capitolo IV: Ygramul, Le Molte">D</a> <a href="capitoli/e.html" title="Capitolo V: I Bisolitari">E</a> <a href="capitoli/f.html" title="Capitolo VI: Le tre Porte Magiche">F</a> <a href="capitoli/g.html" title="Capitolo VII: La Voce del Silenzio">G</a> <a href="capitoli/h.html" title="Capitolo VIII: Il Paese della Mala Genìa">H</a> <a href="capitoli/i.html" title="Capitolo IX: La città dei fantasmi">I</a> <a href="capitoli/j.html" title="Capitolo X: Il volo verso la Torre d&#x27;Avorio">J</a> <a href="capitoli/k.html" title="Capitolo XI: L&#x27;Infanta Imperatrice">K</a> <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a> <a href="capitoli/q.html" title="Capitolo XVII: Un drago per l&#x27;Eroe Inrico">Q</a> <a href="capitoli/r.html" title="Capitolo XVIII: Gli Acharai">R</a> <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a> <a href="capitoli/t.html" title="Capitolo XX: La Mano che vede">T</a> <a href="capitoli/u.html" title="Capitolo XXI: Il Monastero delle Stelle">U</a> <a href="capitoli/v.html" title="Capitolo XXII: La battaglia della Torre d&#x27;Avorio">V</a> <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></p>
       </li>
-      <li class="scheda" id="cairon">
-        <h3>Cairon</h3>
-        <p class="voce"><b>Moses Gunn</b> · voce italiana di Andrea Bosic</p>
-        <p class="orig">Nel libro: Cairone, il centauro nero</p>
-        <p>Il medico della Torre. Annuncia che nessun rimedio conosciuto può salvare l'Imperatrice
-        e consegna Auryn a chi andrà a cercarne uno. Si aspetta un guerriero adulto, e si trova
-        davanti un ragazzo.</p>
-        <span class="cap scn">Scene: <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a></span>
+      <li class="scheda" id="fucur">
+        <h3>Fùcur</h3>
+        <p class="orig">Fuchur</p>
+        <p>Un Drago della Fortuna, lungo, bianco, con squame di madreperla. Atreiu lo libera
+        dalla tela di Ygramul e da allora non lo lascia più. Non promette mai che andrà bene:
+        dice che si può sempre sperare. Vola meglio quando è felice.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/d.html" title="Capitolo IV: Ygramul, Le Molte">D</a> <a href="capitoli/e.html" title="Capitolo V: I Bisolitari">E</a> <a href="capitoli/h.html" title="Capitolo VIII: Il Paese della Mala Genìa">H</a> <a href="capitoli/j.html" title="Capitolo X: Il volo verso la Torre d&#x27;Avorio">J</a> <a href="capitoli/k.html" title="Capitolo XI: L&#x27;Infanta Imperatrice">K</a> <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a> <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a> <a href="capitoli/u.html" title="Capitolo XXI: Il Monastero delle Stelle">U</a> <a href="capitoli/v.html" title="Capitolo XXII: La battaglia della Torre d&#x27;Avorio">V</a> <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></p>
       </li>
-      <li class="scheda" id="mordiroccia">
-        <h3>Mordiroccia</h3>
-        <p class="voce">voce originale di Alan Oppenheimer · voce italiana di Giorgio Gusso</p>
-        <p class="orig">Nel libro: Piornakzak il Mordipietra</p>
-        <p>Un gigante di pietra che mangia sassi e viaggia su una bicicletta di roccia. È il primo
-        a raccontare il Nulla, ed è sua una delle immagini più tristi del film: seduto su un
-        frammento di Fantàsia, guarda le sue mani grandi e forti, che non hanno saputo trattenere
-        nessuno.</p>
-        <span class="cap scn">Scene: <a href="scene/04.html" title="Scena 4: I messaggeri">4</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a></span>
+      <li class="scheda" id="infanta">
+        <h3>L'Infanta Imperatrice</h3>
+        <p class="orig">Die Kindliche Kaiserin</p>
+        <p>Ha l'aspetto di una bambina ed è più antica di tutto. Non governa, non giudica: è il
+        centro da cui ogni creatura di Fantàsia trae la vita. La sua malattia è il Nulla. Il nome
+        nuovo che Bastiano le dà è <em>Fiordiluna</em>. Non si incontra mai due volte.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a> <a href="capitoli/k.html" title="Capitolo XI: L&#x27;Infanta Imperatrice">K</a> <a href="capitoli/l.html" title="Capitolo XII: Il Vecchio della Montagna Vagante">L</a> <a href="capitoli/m.html" title="Capitolo XIII: Perelun, il Bosco Notturno">M</a></span></p>
       </li>
-      <li class="scheda" id="teeny-weeny">
-        <h3>Teeny Weeny</h3>
-        <p class="voce"><b>Deep Roy</b> · voce italiana di Paolo Lombardi</p>
-        <p class="orig">Nel libro: uno dei tanti messaggeri</p>
-        <p>Un ometto che cavalca una lumaca da corsa e ne va molto fiero. È la nota comica dei
-        messaggeri, quella che fa ridere Bastian prima che arrivi la paura.</p>
-        <span class="cap scn">Scene: <a href="scene/04.html" title="Scena 4: I messaggeri">4</a></span>
+      <li class="scheda" id="cairone">
+        <h3>Cairone</h3>
+        <p class="orig">Caíron</p>
+        <p>Il centauro nero, il più famoso medico di Fantàsia. Capisce che la malattia
+        dell'Infanta non si cura con le medicine, e porta AURYN ad Atreiu nel Mare Erboso.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a></span></p>
       </li>
-      <li class="scheda" id="pipistrello">
-        <h3>Il cavaliere del pipistrello</h3>
-        <p class="voce"><b>Tilo Prückner</b> · voce italiana di Leo Gullotta</p>
-        <p class="orig">Nell'originale inglese: Night Hob</p>
-        <p>Un piccolo mago che vola su un pipistrello sempre sul punto di addormentarsi. Insieme a
-        Teeny Weeny e a Mordiroccia porta alla Torre la notizia del Nulla.</p>
-        <span class="cap scn">Scene: <a href="scene/04.html" title="Scena 4: I messaggeri">4</a></span>
+      <li class="scheda" id="artax">
+        <h3>Artax</h3>
+        <p class="orig">Artax</p>
+        <p>Il cavallo di Atreiu, piccolo e forte. Nelle Paludi della Tristezza smette di lottare
+        e sprofonda: la prima grande perdita della storia, e la prima lacrima di Bastiano.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a> <a href="capitoli/c.html" title="Capitolo III: La vecchissima Morla">C</a></span></p>
+      </li>
+      <li class="scheda" id="morla">
+        <h3>Morla la Vegliarda</h3>
+        <p class="orig">Die Uralte Morla</p>
+        <p>Una tartaruga gigantesca, vecchia come il mondo, il cui guscio forma il Monte Corno.
+        Parla di sé al plurale ed è indifferente a tutto, perfino alla fine di Fantàsia.
+        Indirizza Atreiu all'Oracolo Meridionale.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/c.html" title="Capitolo III: La vecchissima Morla">C</a></span></p>
+      </li>
+      <li class="scheda" id="ygramul">
+        <h3>Ygramul, Le Molte</h3>
+        <p class="orig">Ygramul, die Viele</p>
+        <p>Uno sciame di insetti d'acciaio azzurro che si muove come un solo corpo e prende ogni
+        forma. Il suo veleno uccide in un'ora, ma permette di trasportarsi ovunque.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/d.html" title="Capitolo IV: Ygramul, Le Molte">D</a></span></p>
+      </li>
+      <li class="scheda" id="bisolitari">
+        <h3>Enghivuc e Urgula</h3>
+        <p class="orig">Engywuck e Urgl, «i Bisolitari»</p>
+        <p>Due gnomi anziani che vivono vicino all'Oracolo. Lui studia l'Oracolo da anni senza
+        osare entrarci; lei, burbera e pratica, guarisce Atreiu e Fùcur con le erbe.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/e.html" title="Capitolo V: I Bisolitari">E</a> <a href="capitoli/f.html" title="Capitolo VI: Le tre Porte Magiche">F</a></span></p>
+      </li>
+      <li class="scheda" id="uyulala">
+        <h3>Uyulala</h3>
+        <p class="orig">Uyulála</p>
+        <p>La Voce del Silenzio, nel cuore dell'Oracolo Meridionale. Non ha corpo: è fatta solo
+        di suono e parla in versi. Rivela ad Atreiu che l'Infanta ha bisogno di un nuovo nome.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/g.html" title="Capitolo VII: La Voce del Silenzio">G</a></span></p>
+      </li>
+      <li class="scheda" id="giganti">
+        <h3>I Giganti del Vento</h3>
+        <p class="orig">Die Windriesen</p>
+        <p>Quattro spiriti dei venti che passano l'eternità a combattersi. Non sanno dove siano
+        i confini di Fantàsia, perché non ce ne sono. Nella loro tempesta Atreiu perde AURYN.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/h.html" title="Capitolo VIII: Il Paese della Mala Genìa">H</a></span></p>
+      </li>
+      <li class="scheda" id="mork">
+        <h3>Mork</h3>
+        <p class="orig">Gmork</p>
+        <p>Il lupo mannaro, creatura senza un mondo proprio, che può passare da Fantàsia al mondo
+        degli uomini. Mandato a uccidere Atreiu, gli spiega che cos'è il Nulla. Muore con i denti
+        piantati nella gamba del ragazzo.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/i.html" title="Capitolo IX: La città dei fantasmi">I</a> <a href="capitoli/j.html" title="Capitolo X: Il volo verso la Torre d&#x27;Avorio">J</a></span></p>
+      </li>
+      <li class="scheda" id="vecchio">
+        <h3>Il Vecchio della Montagna Vagante</h3>
+        <p class="orig">Der Alte vom Wandernden Berge</p>
+        <p>Scrive tutto ciò che accade in Fantàsia mentre accade: non inventa, ricorda. Quando
+        l'Infanta lo costringe a leggere il suo libro dall'inizio, la storia comincia a ripetersi
+        su se stessa.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/l.html" title="Capitolo XII: Il Vecchio della Montagna Vagante">L</a></span></p>
+      </li>
+      <li class="scheda" id="messaggeri">
+        <h3>I quattro messaggeri</h3>
+        <p class="orig">Blubb, Ukuk, Wuswusul, Piornakzak</p>
+        <p>Un fuoco fatuo, un Minuscolino sulla sua lumaca da corsa, un Incubino e un Mordipietra
+        con la bicicletta di sasso: i primi a dare l'allarme sul Nulla, nel Bosco Frusciante.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/a.html" title="Capitolo I: Fantàsia in pericolo">A</a> <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a></span></p>
       </li>
     </ul>
   </section>
 
   <section class="gruppo-personaggi largo" id="viaggio" aria-labelledby="t-viaggio">
-    <h2 id="t-viaggio">Il viaggio di Atreyu</h2>
+    <h2 id="t-viaggio">Il viaggio di Bastiano</h2>
     <ul class="schede">
-      <li class="scheda" id="atreyu">
-        <h3>Atreyu</h3>
-        <p class="voce"><b>Noah Hathaway</b> · voce italiana di Giorgio Borghetti</p>
-        <p class="orig">Nel libro: Atreiu, dei Pelleverde</p>
-        <p>Un giovane guerriero delle praterie, scelto per la Grande Ricerca. Ha l'età di Bastian ed
-        è tutto quello che Bastian vorrebbe essere: coraggioso, agile, sicuro. Perde il cavallo,
-        Auryn, quasi la vita, e alla fine crede di aver fallito. Ha invece fatto l'unica cosa
-        necessaria: ha portato la storia fino al suo lettore.</p>
-        <span class="cap scn">Scene: <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/06.html" title="Scena 6: Le Paludi della Tristezza">6</a> <a href="scene/07.html" title="Scena 7: Morla">7</a> <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a> <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a> <a href="scene/10.html" title="Scena 10: Il volo e la caduta">10</a> <a href="scene/11.html" title="Scena 11: Gmork">11</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a></span>
+      <li class="scheda" id="fiordiluna">
+        <h3>Fiordiluna</h3>
+        <p class="orig">Mondenkind</p>
+        <p>È l'Infanta Imperatrice con il suo nome nuovo. Nel buio, con un granello di sabbia in
+        mano, affida AURYN a Bastiano e scompare. Bastiano passerà la seconda parte a sperare di
+        rivederla.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/l.html" title="Capitolo XII: Il Vecchio della Montagna Vagante">L</a> <a href="capitoli/m.html" title="Capitolo XIII: Perelun, il Bosco Notturno">M</a></span></p>
       </li>
-      <li class="scheda" id="artax">
-        <h3>Artax</h3>
-        <p class="orig">Nel libro: Artax, che però sa parlare</p>
-        <p>Il cavallo bianco di Atreyu. Nelle Paludi della Tristezza si lascia vincere dalla
-        malinconia e affonda, mentre Atreyu lo implora di muoversi. È la scena che ha segnato
-        un'intera generazione di bambini.</p>
-        <span class="cap scn">Scene: <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/06.html" title="Scena 6: Le Paludi della Tristezza">6</a></span>
+      <li class="scheda" id="graograman">
+        <h3>Graogramàn</h3>
+        <p class="orig">Graógramán, die Bunte Tod</p>
+        <p>La Morte Multicolore: un leone il cui fuoco uccide tutto ciò che si avvicina. Ogni
+        notte diventa pietra, e dal deserto nasce il Bosco Notturno. Spiega a Bastiano il senso
+        di «Fa' ciò che vuoi» e gli affida la spada Sikanda.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/o.html" title="Capitolo XV: Graogramàn la Morte Multicolore">O</a></span></p>
       </li>
-      <li class="scheda" id="morla">
-        <h3>Morla</h3>
-        <p class="voce">voce originale di Robert Easton</p>
-        <p class="orig">Nel libro: la Vecchia Morla</p>
-        <p>Una tartaruga gigantesca, antica come una montagna, che parla di sé al plurale. Non le
-        importa più di niente, neanche che Fantàsia muoia. Starnutisce, ride, e per Atreyu ha una
-        sola informazione: l'Oracolo del Sud, lontanissimo, forse sa la risposta.</p>
-        <span class="cap scn">Scene: <a href="scene/07.html" title="Scena 7: Morla">7</a></span>
+      <li class="scheda" id="querquobad">
+        <h3>Querquobad</h3>
+        <p class="orig">Quérquobad</p>
+        <p>Il Vegliardo d'Argento che governa Amarganta, la città sul Lago di Muru.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a></span></p>
       </li>
-      <li class="scheda" id="falkor">
-        <h3>Falkor</h3>
-        <p class="voce">voce originale di Alan Oppenheimer · voce italiana di Giampaolo Saccarola</p>
-        <p class="orig">Nel libro: Fùcur, il drago della fortuna</p>
-        <p>Il drago della fortuna, bianco e morbido, con un muso quasi da cane e una risata
-        contagiosa. Salva Atreyu, lo porta in volo, ritrova Auryn e alla fine porta Bastian nel
-        mondo reale. Crede che con la fortuna tutto sia possibile, e il film gli dà ragione.</p>
-        <span class="cap scn">Scene: <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a> <a href="scene/10.html" title="Scena 10: Il volo e la caduta">10</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a> <a href="scene/14.html" title="Scena 14: Un granello di sabbia">14</a></span>
+      <li class="scheda" id="inrico">
+        <h3>Inrico e Oglamàr</h3>
+        <p class="orig">Hynreck e Oglámar</p>
+        <p>Un eroe senza imprese e la principessa che vuole sposare solo un eroe. Per loro Bastiano
+        inventa il drago Smarg. La loro storia resta aperta: è «un'altra storia».</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a> <a href="capitoli/q.html" title="Capitolo XVII: Un drago per l&#x27;Eroe Inrico">Q</a></span></p>
       </li>
-      <li class="scheda" id="engywook">
-        <h3>Engywook</h3>
-        <p class="voce"><b>Sydney Bromley</b> · voce italiana di Marcello Mandò</p>
-        <p class="orig">Nel libro: Enghivuc</p>
-        <p>Uno gnomo scienziato che da anni studia le porte dell'Oracolo con il suo telescopio.
-        Brontolone, vanitoso, a modo suo coraggioso: è lui a spiegare ad Atreyu che cosa lo aspetta.</p>
-        <span class="cap scn">Scene: <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a> <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a></span>
+      <li class="scheda" id="smarg">
+        <h3>Smarg</h3>
+        <p class="orig">Smärg</p>
+        <p>Il drago mostruoso inventato da Bastiano perché Inrico abbia qualcuno da sconfiggere.
+        Rapisce Oglamàr e la porta nel Paese di Morgul. È il primo male creato da Bastiano.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/q.html" title="Capitolo XVII: Un drago per l&#x27;Eroe Inrico">Q</a></span></p>
       </li>
-      <li class="scheda" id="urgl">
-        <h3>Urgl</h3>
-        <p class="voce"><b>Patricia Hayes</b> · voce italiana di Elena Magoia</p>
-        <p class="orig">Nel libro: Urgula</p>
-        <p>La moglie di Engywook, guaritrice di erbe e intrugli. Cura Atreyu con rimedi dall'odore
-        tremendo e non prende sul serio le teorie del marito. Coppia comica, ma tenera.</p>
-        <span class="cap scn">Scene: <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a> <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a></span>
+      <li class="scheda" id="cavalieri">
+        <h3>Icrione, Isbaldo e Idorno</h3>
+        <p class="orig">Hýkrion, Hýsbald e Hýdorn</p>
+        <p>I tre cavalieri di Amarganta, il forte, il rapido e il tenace, che seguono Bastiano e
+        lo mettono alla prova, uno dopo l'altro. Bastiano li supera tutti, con fin troppa facilità.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a></span></p>
+      </li>
+      <li class="scheda" id="illuan">
+        <h3>Illuàn e Iaia</h3>
+        <p class="orig">Illuán e Jicha</p>
+        <p>Due servitori di Bastiano: un genio dal becco d'uccello e una mula parlante che
+        desidera soltanto portarlo in groppa. Segni di un ragazzo che si abitua a essere servito.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a> <a href="capitoli/t.html" title="Capitolo XX: La Mano che vede">T</a></span></p>
+      </li>
+      <li class="scheda" id="xayide">
+        <h3>Xayide</h3>
+        <p class="orig">Xayíde</p>
+        <p>La maga del castello di Horok, la Mano che vede. Comanda giganti in armatura vuoti,
+        mossi dalla sua sola volontà. Lusinga Bastiano, lo spinge a diffidare di Atreiu e a farsi
+        imperatore.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/t.html" title="Capitolo XX: La Mano che vede">T</a> <a href="capitoli/u.html" title="Capitolo XXI: Il Monastero delle Stelle">U</a> <a href="capitoli/v.html" title="Capitolo XXII: La battaglia della Torre d&#x27;Avorio">V</a></span></p>
+      </li>
+      <li class="scheda" id="argax">
+        <h3>Argax</h3>
+        <p class="orig">Argax</p>
+        <p>La scimmia che fa da guardiano nella Città degli Imperatori. Spiega a Bastiano chi sono
+        quegli uomini smemorati che giocano a dadi con le lettere.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/w.html" title="Capitolo XXIII: La Città degli Imperatori">W</a></span></p>
+      </li>
+      <li class="scheda" id="aiuola">
+        <h3>Donna Aiuola</h3>
+        <p class="orig">Dame Aiuóla</p>
+        <p>Abita la Casa che Muta. Da lei crescono frutti come da un albero; nutre e accudisce
+        Bastiano come una madre, finché lui non desidera, finalmente, saper amare.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/x.html" title="Capitolo XXIV: Donna Aiuola">X</a></span></p>
+      </li>
+      <li class="scheda" id="yor">
+        <h3>Yor</h3>
+        <p class="orig">Yor</p>
+        <p>Il minatore cieco di Minroud, la Miniera delle Immagini, dove sono sepolti i sogni
+        dimenticati degli uomini. Lavora al buio e in silenzio, e accoglie Bastiano come aiutante.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/y.html" title="Capitolo XXV: La Miniera delle Immagini">Y</a></span></p>
       </li>
     </ul>
   </section>
 
-  <section class="gruppo-personaggi largo" id="ombre" aria-labelledby="t-ombre">
-    <h2 id="t-ombre">Il Nulla e le prove</h2>
+  <section class="gruppo-personaggi largo" id="popoli" aria-labelledby="t-popoli">
+    <h2 id="t-popoli">Popoli e creature</h2>
     <ul class="schede">
-      <li class="scheda" id="nulla">
-        <h3>Il Nulla</h3>
-        <p class="orig">Nel libro: il Nulla</p>
-        <p>Non è un mostro e non ha una forma. Il film lo mostra come una tempesta, un vento che
-        strappa via il paesaggio e lascia il vuoto. Gmork spiega che cos'è: la disperazione degli
-        uomini che hanno smesso di sognare.</p>
-        <span class="cap scn">Scene: <a href="scene/04.html" title="Scena 4: I messaggeri">4</a> <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/10.html" title="Scena 10: Il volo e la caduta">10</a> <a href="scene/11.html" title="Scena 11: Gmork">11</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a></span>
+      <li class="scheda" id="pelleverde">
+        <h3>I Pelleverde</h3>
+        <p class="orig">Grünhäute</p>
+        <p>Il popolo di Atreiu, cacciatori del Mare Erboso che vivono in tende e cacciano i bufali
+        di porpora, con i quali hanno un patto di rispetto.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a></span></p>
       </li>
-      <li class="scheda" id="gmork">
-        <h3>Gmork</h3>
-        <p class="voce">voce originale di Alan Oppenheimer · voce italiana di Carlo Valli</p>
-        <p class="orig">Nel libro: Mork, il lupo mannaro</p>
-        <p>Un lupo nero dagli occhi verdi, servo del potere che sta dietro il Nulla, mandato a
-        uccidere Atreyu. Lo segue per tutto il film senza farsi vedere. Quando finalmente parla,
-        nelle rovine, dice la cosa più vera del film: chi non ha speranze è facile da controllare.</p>
-        <span class="cap scn">Scene: <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a> <a href="scene/11.html" title="Scena 11: Gmork">11</a></span>
+      <li class="scheda" id="acharai">
+        <h3>Acharai e Uzzolini</h3>
+        <p class="orig">Acharai e Schlamuffen</p>
+        <p>Creature bruttissime che piangono di continuo, e dalle cui lacrime nasce l'argento di
+        Amarganta. Bastiano le trasforma in Uzzolini, allegri e svolazzanti e senza memoria.
+        Saranno loro a portarlo, alla fine, verso le Acque della Vita.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/r.html" title="Capitolo XVIII: Gli Acharai">R</a> <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a> <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></p>
       </li>
-      <li class="scheda" id="sfingi">
-        <h3>Le sfingi</h3>
-        <p class="orig">Nel libro: la Porta del Grande Enigma</p>
-        <p>Due enormi statue che si fronteggiano davanti alla prima porta. Aprono gli occhi su chi
-        non è sicuro del proprio valore, e lo fulminano.</p>
-        <span class="cap scn">Scene: <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a></span>
+      <li class="scheda" id="yskalnari">
+        <h3>Gli Yskalnari</h3>
+        <p class="orig">Yskálnari</p>
+        <p>Navigano sul Mare delle Nebbie e pensano come un solo essere. Bastiano trova con loro
+        una comunità, ma una comunità in cui nessuno è qualcuno.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/x.html" title="Capitolo XXIV: Donna Aiuola">X</a></span></p>
       </li>
-      <li class="scheda" id="specchio">
-        <h3>Lo Specchio Magico</h3>
-        <p class="orig">Nel libro: la Porta dello Specchio Magico</p>
-        <p>Mostra a ciascuno la persona che è davvero. Atreyu ci vede un ragazzo in una soffitta
-        con un libro in mano: Bastian.</p>
-        <span class="cap scn">Scene: <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a></span>
+      <li class="scheda" id="imperatori">
+        <h3>Gli ex imperatori</h3>
+        <p class="orig">gli abitanti della Città degli Imperatori</p>
+        <p>Figli d'uomo che hanno speso in Fantàsia tutti i ricordi, fino a voler diventare
+        imperatori. Non possono più desiderare, né tornare. Sono ciò che Bastiano rischia di diventare.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/w.html" title="Capitolo XXIII: La Città degli Imperatori">W</a></span></p>
       </li>
-      <li class="scheda" id="oracolo">
-        <h3>L'Oracolo del Sud</h3>
-        <p class="orig">Nel libro: Uyulala, una voce senza corpo</p>
-        <p>Due statue di pietra che parlano con una voce di donna. Rivelano ad Atreyu la cura:
-        l'Imperatrice ha bisogno di un nome nuovo, che solo un figlio degli uomini può darle, oltre
-        i confini di Fantàsia.</p>
-        <span class="cap scn">Scene: <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a></span>
+      <li class="scheda" id="mordipietra">
+        <h3>I Mordipietra</h3>
+        <p class="orig">Felsenbeißer</p>
+        <p>Giganti di roccia che si nutrono di pietra. Uno di loro, Piornakzak, è tra i quattro
+        messaggeri del primo capitolo.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/a.html" title="Capitolo I: Fantàsia in pericolo">A</a></span></p>
       </li>
-      <li class="scheda" id="auryn">
-        <h3>Auryn</h3>
-        <p class="orig">Nel libro: AURYN, lo Splendore</p>
-        <p>Il medaglione con due serpenti, uno chiaro e uno scuro, che si mordono la coda. Protegge
-        chi lo porta e lo guida. Nel romanzo, sul retro, porta una scritta, «Fa' ciò che vuoi»,
-        che sarà la chiave della seconda metà: il film non ne ha bisogno, perché si ferma prima.</p>
-        <span class="cap scn">Scene: <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a> <a href="scene/10.html" title="Scena 10: Il volo e la caduta">10</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a> <a href="scene/14.html" title="Scena 14: Un granello di sabbia">14</a></span>
+      <li class="scheda" id="draghi">
+        <h3>I Draghi della Fortuna</h3>
+        <p class="orig">Glücksdrachen</p>
+        <p>Creature dell'aria e della gioia, tra le più rare di Fantàsia. Non hanno ali di
+        pipistrello come i draghi delle fiabe: nuotano nel cielo.</p>
+        <p class="cap"><span class="cap">Capitoli: <a href="capitoli/d.html" title="Capitolo IV: Ygramul, Le Molte">D</a></span></p>
       </li>
     </ul>
   </section>
 
-  <p class="nota">I nomi delle voci italiane sono quelli del doppiaggio del 1984 curato dalla
-  S.A.S. Per le differenze con il romanzo vedi <a href="film-e-libro.html">Film e libro</a>; per i
-  personaggi del libro, compresi quelli della seconda metà che il film non racconta, vedi
-  <a href="personaggi-libro.html">I personaggi del romanzo</a>.</p>
+  <p class="nota">I nomi seguono la traduzione italiana di Amina Pandolfi. Sotto ogni nome c'è
+  la forma dell'originale tedesco, utile per orientarsi tra edizioni, film e traduzioni diverse.</p>
 </main>
 
 <footer class="piede">
   <p class="formula">Ma questa è un'altra storia, e si dovrà raccontare un'altra volta.</p>
-  <p>Guida in italiano alla <cite>Storia infinita</cite>, il film di Wolfgang Petersen (1984), e al romanzo di Michael Ende da cui è tratto (1979).</p>
-  <p>Testi e disegni originali di questo sito, che non riproduce immagini del film. Le brevi citazioni sono riportate a scopo di commento.</p>
+  <p>Guida in italiano alla <cite>Storia infinita</cite> di Michael Ende (<cite lang="de">Die unendliche Geschichte</cite>, 1979).</p>
+  <p>Testi originali di questo sito. Le brevi citazioni del romanzo sono riportate a scopo di commento; i nomi seguono la traduzione italiana di Amina Pandolfi.</p>
   <p><a href="#inizio">Torna all'inizio della pagina</a></p>
 </footer>
-<script src="assets/storia.js?v=7" defer></script>
+<script src="assets/storia.js?v=3" defer></script>
 </body>
 </html>

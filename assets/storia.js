@@ -132,7 +132,7 @@
   });
 })();
 
-/* Atlante: Fantàsia scena per scena (film) o capitolo per capitolo (libro). */
+/* Atlante: Fantàsia capitolo per capitolo. */
 (function () {
   var quadro = document.querySelector(".atlante-quadro");
   if (!quadro) return;
@@ -148,14 +148,14 @@
   var macchie = svg.querySelectorAll(".velo .macchia");
   var buio = svg.querySelector(".velo .buio");
   var granello = svg.querySelector(".granello");
-  var tuttoAt = dati.tutto, nulla = dati.nulla;
+  var lettere = "✦ABCDEFGHIJKLMNOPQRSTUVWXYZ∞";
   comandi.hidden = false;
 
   function mostra(c) {
-    var tutto = c === tuttoAt;
-    var et = dati.etichette[c];
-    stato.innerHTML = (et ? "<strong>" + et + "</strong>" : "") + (dati.stati[c] || "");
-    cursore.setAttribute("aria-valuetext", dati.nomi[c] || String(c));
+    var tutto = c === 27;
+    stato.innerHTML = "<strong>" + lettere[c] + "</strong>" + (dati.stati[c] || "");
+    cursore.setAttribute("aria-valuetext",
+      tutto ? "Tutto il libro" : (c === 0 ? "Introduzione" : "Capitolo " + lettere[c]));
     tappe.forEach(function (t) {
       var esiste = +t.getAttribute("data-esiste"), dal = +t.getAttribute("data-dal");
       var al = +t.getAttribute("data-al"), rinasce = +t.getAttribute("data-rinasce");
@@ -168,14 +168,14 @@
       var cap = +v.getAttribute("data-cap"), fine = +v.getAttribute("data-fine");
       v.classList.toggle("nascosto", !tutto && (c < cap || c > fine));
     });
-    // il Nulla cresce dentro il suo intervallo; poi resta solo un granello di sabbia
-    var k = c >= nulla[0] && c <= nulla[1] ? (c - nulla[0]) / (nulla[1] - nulla[0]) : -1;
+    // il Nulla cresce dalla A alla L; alla L resta solo un granello di sabbia
+    var k = c >= 1 && c <= 12 ? (c - 1) / 11 : -1;
     macchie.forEach(function (m) {
       var r0 = +m.getAttribute("data-r0"), r1 = +m.getAttribute("data-r1");
       m.setAttribute("r", k < 0 ? "0" : String(Math.round(r0 + (r1 - r0) * k)));
     });
-    buio.style.opacity = dati.buio.indexOf(c) >= 0 ? "0.96" : "0";
-    granello.style.opacity = dati.granello.indexOf(c) >= 0 ? "1" : "0";
+    buio.style.opacity = c === 12 ? "0.96" : "0";
+    granello.style.opacity = c === 12 || c === 13 ? "1" : "0";
     if (scheda) { scheda.hidden = true; tappe.forEach(function (t) { t.classList.remove("attiva"); }); }
   }
   cursore.addEventListener("input", function () { mostra(+cursore.value); });
