@@ -16,7 +16,7 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 SORGENTI = RADICE / "sorgenti"
-VERSIONE = "6"  # da aumentare quando cambiano style.css o storia.js
+VERSIONE = "7"  # da aumentare quando cambiano style.css o storia.js
 
 TITOLO_SITO = "La storia infinita"
 
@@ -144,6 +144,8 @@ PAGINE = [
      "Il successo del film, la canzone di Limahl, i seguiti del 1990 e del 1994, Stranger Things, e il culto di una generazione."),
     ("libro.html", "libro", "Il libro di Michael Ende",
      "Il romanzo da cui è tratto il film: i 26 capitoli dalla A alla Z, la seconda parte che il film non racconta, i desideri di Bastiano, l'autore."),
+    ("atlante-libro.html", "libro", "Atlante di Fantàsia nel romanzo",
+     "Una mappa immaginaria di Fantàsia che cambia capitolo per capitolo: il viaggio di Atreiu, l'avanzata del Nulla, la nuova Fantàsia di Bastiano."),
     ("personaggi-libro.html", "libro", "I personaggi del romanzo",
      "I personaggi del romanzo di Michael Ende con i nomi della traduzione italiana: Bastiano, Atreiu, Fùcur, l'Infanta Imperatrice, Xayide, il Vecchio della Montagna Vagante."),
     ("desideri.html", "libro", "La via dei desideri",
@@ -343,6 +345,74 @@ STATI_ATLANTE = [
     "Tutto il libro insieme: in verde il viaggio di Atreiu, in rosso quello di Bastiano.",
 ]
 
+LUOGHI_FILM = [
+    # id, nome, x, y, chi, esiste, dal, al, rinasce, scene, testo
+    ("bosco", "Il bosco dei messaggeri", 170, 150, "a", 0, 4, 11, 14, "4",
+     "Qui, di notte, Mordiroccia, Teeny Weeny e il cavaliere del pipistrello si scambiano la notizia: il Nulla."),
+    ("torre", "Torre d'Avorio", 500, 340, "a", 0, 5, 13, 14, "5 12 13 14",
+     "Il centro di Fantàsia, un fiore di vetro dove l'Imperatrice Bambina è malata. Da qui Atreyu parte, e qui torna."),
+    ("paludi", "Paludi della Tristezza", 210, 520, "a", 0, 6, 11, 14, "6",
+     "Chi si lascia prendere dalla tristezza affonda. Qui Artax si ferma e sprofonda."),
+    ("morla", "Il guscio di Morla", 330, 615, "a", 0, 7, 11, 14, "7",
+     "Una montagna in mezzo alla palude: è la vecchia tartaruga, che non si interessa più di niente."),
+    ("engywook", "L'osservatorio di Engywook", 600, 600, "a", 0, 8, 9, 14, "8",
+     "La casa dei due gnomi, con il telescopio puntato sulle porte dell'Oracolo."),
+    ("oracolo", "Le porte dell'Oracolo del Sud", 800, 520, "a", 0, 9, 9, 14, "9",
+     "Le sfingi, lo Specchio Magico, le statue che parlano. Poco dopo, il Nulla arriva anche qui."),
+    ("riva", "La riva della caduta", 870, 320, "a", 0, 10, 11, 14, "10",
+     "Dove Atreyu si risveglia dopo essere caduto da Falkor, solo e senza Auryn."),
+    ("rovine", "Le rovine di Gmork", 790, 150, "a", 0, 11, 11, 14, "11",
+     "Rovine circondate dal Nulla, con dipinti che sembrano raccontare il viaggio di Atreyu. Qui aspetta Gmork."),
+]
+
+VIE_FILM = [
+    # da, a, chi, scena in cui compare, curvatura
+    ("torre", "paludi", "atreiu", 6, 50),
+    ("paludi", "morla", "atreiu", 7, -30),
+    ("morla", "engywook", "atreiu", 8, 40),
+    ("engywook", "oracolo", "atreiu", 9, -30),
+    ("oracolo", "riva", "atreiu", 10, 40),
+    ("riva", "rovine", "atreiu", 11, -30),
+    ("rovine", "torre", "atreiu", 12, 60),
+]
+
+MACCHIE_FILM = [(230, 40, 15, 210), (990, 40, 0, 260), (20, 660, 0, 230),
+                (990, 660, 0, 240), (680, 420, 0, 110), (420, 470, 0, 100),
+                (650, 250, 0, 120), (330, 300, 0, 110), (40, 330, 0, 130),
+                (450, 120, 0, 130)]
+
+STATI_FILM = [
+    "",
+    "Il mondo reale. Fantàsia non si vede ancora, ma c'è, intera.",
+    "Coreander parla di un libro «non sicuro». Fantàsia aspetta tra le sue pagine.",
+    "In soffitta, Bastian apre il libro.",
+    "Nel bosco i messaggeri si scambiano la notizia: il Nulla si è aperto ovunque.",
+    "Alla Torre d'Avorio, Cairon affida Auryn ad Atreyu.",
+    "Le Paludi della Tristezza. Artax non ce la fa.",
+    "Morla, nel suo guscio in mezzo alla palude, parla dell'Oracolo del Sud.",
+    "Falkor porta Atreyu da Engywook e Urgl, davanti alle porte.",
+    "Le sfingi, lo Specchio Magico, l'Oracolo. Il Nulla arriva anche qui.",
+    "In volo, il Nulla scaraventa Atreyu giù da Falkor.",
+    "Nelle rovine circondate dal Nulla, Gmork aspetta.",
+    "Di Fantàsia restano frammenti nel vuoto. Atreyu arriva alla Torre.",
+    "Bastian grida il nome. Buio. Resta un granello di sabbia.",
+    "Fantàsia rinasce dai desideri di Bastian.",
+    "Tutto il film insieme: il viaggio di Atreyu, dalla Torre alla Torre.",
+]
+
+MODI_ATLANTE = {
+    "libro": dict(luoghi=LUOGHI, vie=VIE, macchie=MACCHIE_NULLA, stati=STATI_ATLANTE,
+                  minimo=0, tutto=27, nulla=[1, 12], buio=[12], granello=[12, 13],
+                  etichette=list("✦ABCDEFGHIJKLMNOPQRSTUVWXYZ∞"),
+                  nomi=["Introduzione"] + [f"Capitolo {l}" for l in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"] + ["Tutto il libro"],
+                  cursore="Sposta il segnalibro: Fantàsia capitolo per capitolo", labirinto=True),
+    "film": dict(luoghi=LUOGHI_FILM, vie=VIE_FILM, macchie=MACCHIE_FILM, stati=STATI_FILM,
+                 minimo=1, tutto=15, nulla=[4, 12], buio=[13], granello=[13],
+                 etichette=[""] + [str(i) for i in range(1, 15)] + ["∞"],
+                 nomi=[""] + [f"Scena {i}" for i in range(1, 15)] + ["Tutto il film"],
+                 cursore="Scorri la pellicola: Fantàsia scena per scena", labirinto=False),
+}
+
 
 def _curva(x1, y1, x2, y2, k):
     mx, my = (x1 + x2) / 2, (y1 + y2) / 2
@@ -352,30 +422,36 @@ def _curva(x1, y1, x2, y2, k):
     return f"M{x1} {y1} Q{cx:.0f} {cy:.0f} {x2} {y2}"
 
 
-def atlante(su=""):
+def atlante(su="", modo="film"):
     import json
-    pos = {l[0]: l for l in LUOGHI}
+    m = MODI_ATLANTE[modo]
+    pos = {l[0]: l for l in m["luoghi"]}
     parti = ['<div class="atlante-quadro largo">',
              '<svg class="atlante" viewBox="0 0 1000 680" role="group" aria-label="Mappa immaginaria di Fantàsia">',
              '<defs><filter id="sfuma" x="-50%" y="-50%" width="200%" height="200%">'
              '<feGaussianBlur stdDeviation="9"/></filter></defs>']
     # onde del Mare Erboso e del Mare delle Nebbie, e il labirinto attorno alla Torre
-    for i in range(4):
-        y = 375 + i * 16
-        parti.append(f'<path class="onde" d="M60 {y} q15 -8 30 0 t30 0 t30 0 t30 0"/>')
-    for i in range(3):
-        y = 185 + i * 15
-        parti.append(f'<path class="onde" d="M505 {y} q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>')
+    if m["labirinto"]:
+        for i in range(4):
+            y = 375 + i * 16
+            parti.append(f'<path class="onde" d="M60 {y} q15 -8 30 0 t30 0 t30 0 t30 0"/>')
+        for i in range(3):
+            y = 185 + i * 15
+            parti.append(f'<path class="onde" d="M505 {y} q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>')
+    else:
+        for i in range(3):
+            y = 545 + i * 14
+            parti.append(f'<path class="onde" d="M150 {y} q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>')
     for r in (34, 50, 66):
         parti.append(f'<ellipse class="onde" cx="500" cy="340" rx="{r}" ry="{r * 0.72:.0f}" stroke-dasharray="14 7"/>')
     parti.append('<text x="985" y="660" text-anchor="end" class="cartiglio" '
                  'style="font:italic 18px var(--serif);fill:var(--tenue)">Fantàsia non ha confini</text>')
-    for da, a, chi, cap, k in VIE:
+    for da, a, chi, cap, k in m["vie"]:
         x1, y1 = pos[da][2], pos[da][3]
         x2, y2 = pos[a][2], pos[a][3]
-        fine = 12 if chi == "atreiu" else 26
+        fine = (12 if chi == "atreiu" else 26) if modo == "libro" else 12
         parti.append(f'<path class="via {chi}" data-cap="{cap}" data-fine="{fine}" d="{_curva(x1, y1, x2, y2, k)}"/>')
-    for (id_, nome, x, y, chi, esiste, dal, al, rinasce, caps, testo) in LUOGHI:
+    for (id_, nome, x, y, chi, esiste, dal, al, rinasce, caps, testo) in m["luoghi"]:
         destra = x > 760
         tx = x - 14 if destra else x + 14
         anchor = ' text-anchor="end"' if destra else ""
@@ -386,26 +462,32 @@ def atlante(su=""):
             f'<circle class="punto" cx="{x}" cy="{y}" r="8"/>'
             f'<text x="{tx}" y="{y + 6}"{anchor}>{html.escape(nome)}</text></g>')
     parti.append('<g class="velo" filter="url(#sfuma)" aria-hidden="true">')
-    for x, y, r0, r1 in MACCHIE_NULLA:
+    for x, y, r0, r1 in m["macchie"]:
         parti.append(f'<circle class="macchia" cx="{x}" cy="{y}" r="0" data-r0="{r0}" data-r1="{r1}"/>')
     parti.append('<rect class="buio" x="-40" y="-40" width="1080" height="760" style="opacity:0"/></g>')
     parti.append('<circle class="granello" cx="500" cy="340" r="4" style="opacity:0"/>')
     parti.append('</svg><div class="scheda-luogo" aria-live="polite" hidden></div></div>')
     parti.append('<div class="atlante-comandi" hidden>'
-                 '<label for="cursore-atlante">Sposta il segnalibro: Fantàsia capitolo per capitolo</label>'
-                 '<input id="cursore-atlante" type="range" min="0" max="27" step="1" value="27">'
+                 f'<label for="cursore-atlante">{m["cursore"]}</label>'
+                 f'<input id="cursore-atlante" type="range" min="{m["minimo"]}" max="{m["tutto"]}" step="1" value="{m["tutto"]}">'
                  '<p class="atlante-stato" aria-live="polite"></p></div>')
     parti.append('<script type="application/json" id="dati-atlante">'
-                 + json.dumps({"stati": STATI_ATLANTE}, ensure_ascii=False) + "</script>")
+                 + json.dumps({k: m[k] for k in ("stati", "tutto", "nulla", "buio", "granello", "etichette", "nomi")},
+                            ensure_ascii=False) + "</script>")
     return "\n".join(parti)
 
 
-def elenco_luoghi(su=""):
+def elenco_luoghi(su="", modo="film"):
+    m = MODI_ATLANTE[modo]
     righe = ['<ul class="luoghi">']
-    for (id_, nome, x, y, chi, esiste, dal, al, rinasce, caps, testo) in LUOGHI:
-        chi_txt = {"a": "il viaggio di Atreiu", "b": "il viaggio di Bastiano", "ab": "entrambi i viaggi"}[chi]
-        righe.append(f'<li id="luogo-{id_}"><b>{html.escape(nome)}</b> — {html.escape(testo)} '
-                     f'<small>({chi_txt})</small> {rimandi(caps, su)}</li>')
+    for (id_, nome, x, y, chi, esiste, dal, al, rinasce, caps, testo) in m["luoghi"]:
+        if modo == "libro":
+            chi_txt = {"a": "il viaggio di Atreiu", "b": "il viaggio di Bastiano", "ab": "entrambi i viaggi"}[chi]
+            righe.append(f'<li id="luogo-{id_}"><b>{html.escape(nome)}</b> — {html.escape(testo)} '
+                         f'<small>({chi_txt})</small> {rimandi(caps, su)}</li>')
+        else:
+            righe.append(f'<li id="luogo-{id_}"><b>{html.escape(nome)}</b> — {html.escape(testo)} '
+                         f'{rimandi_scene(caps, su)}</li>')
     righe.append("</ul>")
     return "\n".join(righe)
 
@@ -572,8 +654,10 @@ def sostituisci(testo, su=""):
     testo = testo.replace("{{ALFABETO}}", griglia_alfabeto(su))
     testo = testo.replace("{{SCENE}}", griglia_scene(su))
     testo = testo.replace("{{AURYN}}", auryn())
-    testo = testo.replace("{{ATLANTE}}", atlante(su))
-    testo = testo.replace("{{LUOGHI}}", elenco_luoghi(su))
+    testo = testo.replace("{{ATLANTE}}", atlante(su, "film"))
+    testo = testo.replace("{{LUOGHI}}", elenco_luoghi(su, "film"))
+    testo = testo.replace("{{ATLANTE-LIBRO}}", atlante(su, "libro"))
+    testo = testo.replace("{{LUOGHI-LIBRO}}", elenco_luoghi(su, "libro"))
     testo = testo.replace("{{SU}}", su)
     testo = re.sub(r"\{\{CAP:([0a-z ]+)\}\}", lambda m: rimandi(m.group(1), su), testo)
     testo = re.sub(r"\{\{SCENA:([0-9 ]+)\}\}", lambda m: rimandi_scene(m.group(1), su), testo)

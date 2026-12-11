@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke-width='4.5' stroke-linecap='round'%3E%3Cpath d='M16 4.5a11.5 9 0 0 1 0 23' stroke='%239c2a23'/%3E%3Cpath d='M16 27.5a11.5 9 0 0 1 0-23' stroke='%231b6a5e'/%3E%3C/g%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preload" href="assets/fonts/alegreya-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body>
 <a class="salta" href="#testo">Vai al testo</a>
@@ -42,116 +42,79 @@
 <main id="testo">
 <h1>Atlante di Fantàsia</h1>
   <p class="sommario">Fantàsia non ha confini, e non ha nemmeno una geografia fissa: i luoghi
-  stanno dove li porta il desiderio di chi viaggia. Questa è quindi una mappa impossibile,
-  disegnata per orientarsi nella storia più che nello spazio.</p>
+  stanno dove li porta la storia. Questa è quindi una mappa impossibile, disegnata per seguire il
+  viaggio di Atreyu nel film più che per orientarsi nello spazio.</p>
 
 <div class="atlante-quadro largo">
 <svg class="atlante" viewBox="0 0 1000 680" role="group" aria-label="Mappa immaginaria di Fantàsia">
 <defs><filter id="sfuma" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs>
-<path class="onde" d="M60 375 q15 -8 30 0 t30 0 t30 0 t30 0"/>
-<path class="onde" d="M60 391 q15 -8 30 0 t30 0 t30 0 t30 0"/>
-<path class="onde" d="M60 407 q15 -8 30 0 t30 0 t30 0 t30 0"/>
-<path class="onde" d="M60 423 q15 -8 30 0 t30 0 t30 0 t30 0"/>
-<path class="onde" d="M505 185 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>
-<path class="onde" d="M505 200 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>
-<path class="onde" d="M505 215 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>
+<path class="onde" d="M150 545 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>
+<path class="onde" d="M150 559 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>
+<path class="onde" d="M150 573 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0"/>
 <ellipse class="onde" cx="500" cy="340" rx="34" ry="24" stroke-dasharray="14 7"/>
 <ellipse class="onde" cx="500" cy="340" rx="50" ry="36" stroke-dasharray="14 7"/>
 <ellipse class="onde" cx="500" cy="340" rx="66" ry="48" stroke-dasharray="14 7"/>
 <text x="985" y="660" text-anchor="end" class="cartiglio" style="font:italic 18px var(--serif);fill:var(--tenue)">Fantàsia non ha confini</text>
-<path class="via atreiu" data-cap="2" data-fine="12" d="M500 340 Q301 326 120 410"/>
-<path class="via atreiu" data-cap="3" data-fine="12" d="M120 410 Q212 466 240 570"/>
-<path class="via atreiu" data-cap="4" data-fine="12" d="M240 570 Q331 632 440 615"/>
-<path class="via atreiu" data-cap="4" data-fine="12" d="M440 615 Q547 568 660 600"/>
-<path class="via atreiu" data-cap="8" data-fine="12" d="M660 600 Q806 567 900 450"/>
-<path class="via atreiu" data-cap="9" data-fine="12" d="M900 450 Q826 343 870 220"/>
-<path class="via atreiu" data-cap="10" data-fine="12" d="M870 220 Q666 223 500 340"/>
-<path class="via bastiano" data-cap="14" data-fine="26" d="M330 200 Q301 271 230 300"/>
-<path class="via bastiano" data-cap="15" data-fine="26" d="M230 300 Q312 341 330 430"/>
-<path class="via bastiano" data-cap="16" data-fine="26" d="M330 430 Q388 488 470 490"/>
-<path class="via bastiano" data-cap="20" data-fine="26" d="M470 490 Q546 554 640 520"/>
-<path class="via bastiano" data-cap="21" data-fine="26" d="M640 520 Q701 430 800 385"/>
-<path class="via bastiano" data-cap="22" data-fine="26" d="M800 385 Q656 323 500 340"/>
-<path class="via bastiano" data-cap="23" data-fine="26" d="M500 340 Q596 203 760 165"/>
-<path class="via bastiano" data-cap="24" data-fine="26" d="M760 165 Q654 156 560 205"/>
-<path class="via bastiano" data-cap="24" data-fine="26" d="M560 205 Q481 181 440 110"/>
-<path class="via bastiano" data-cap="25" data-fine="26" d="M440 110 Q370 68 290 85"/>
-<path class="via bastiano" data-cap="26" data-fine="26" d="M290 85 Q220 213 85 265"/>
-<g class="tappa a" data-id="luogo-bosco" data-nome="Bosco Frusciante" data-testo="Qui si incontrano i quattro messaggeri, e qui il Nulla si mostra per la prima volta." data-esiste="0" data-dal="1" data-al="12" data-rinasce="99" aria-label="Bosco Frusciante"><circle class="punto" cx="150" cy="140" r="8"/><text x="164" y="146">Bosco Frusciante</text></g>
-<g class="tappa ab" data-id="luogo-torre" data-nome="Torre d&#x27;Avorio" data-testo="Il centro di Fantàsia, dimora dell&#x27;Infanta, in mezzo a un giardino a labirinto. Nella seconda parte vi si combatte la battaglia tra Bastiano e Atreiu." data-esiste="0" data-dal="2" data-al="12" data-rinasce="19" aria-label="Torre d&#x27;Avorio"><circle class="punto" cx="500" cy="340" r="8"/><text x="514" y="346">Torre d&#x27;Avorio</text></g>
-<g class="tappa a" data-id="luogo-mare-erboso" data-nome="Mare Erboso" data-testo="La prateria dei Pelleverde, il popolo di Atreiu, dove pascolano i bufali di porpora." data-esiste="0" data-dal="2" data-al="12" data-rinasce="99" aria-label="Mare Erboso"><circle class="punto" cx="120" cy="410" r="8"/><text x="134" y="416">Mare Erboso</text></g>
-<g class="tappa a" data-id="luogo-paludi" data-nome="Paludi della Tristezza" data-testo="Chi le attraversa perde la voglia di andare avanti. Qui affonda Artax; qui sorge il Monte Corno, il guscio di Morla." data-esiste="0" data-dal="3" data-al="12" data-rinasce="99" aria-label="Paludi della Tristezza"><circle class="punto" cx="240" cy="570" r="8"/><text x="254" y="576">Paludi della Tristezza</text></g>
-<g class="tappa a" data-id="luogo-abisso" data-nome="Profondo Abisso" data-testo="La gola senza fondo dove Ygramul tende la sua tela e Atreiu trova Fùcur." data-esiste="0" data-dal="4" data-al="12" data-rinasce="99" aria-label="Profondo Abisso"><circle class="punto" cx="440" cy="615" r="8"/><text x="454" y="621">Profondo Abisso</text></g>
-<g class="tappa a" data-id="luogo-oracolo" data-nome="Oracolo Meridionale" data-testo="Le tre porte magiche e la Voce del Silenzio. Vicino vivono i Bisolitari." data-esiste="0" data-dal="5" data-al="12" data-rinasce="99" aria-label="Oracolo Meridionale"><circle class="punto" cx="660" cy="600" r="8"/><text x="674" y="606">Oracolo Meridionale</text></g>
-<g class="tappa a" data-id="luogo-giganti" data-nome="Giganti del Vento" data-testo="Ai margini del mondo, che non ha margini: la tempesta in cui Atreiu perde AURYN." data-esiste="0" data-dal="8" data-al="12" data-rinasce="99" aria-label="Giganti del Vento"><circle class="punto" cx="900" cy="450" r="8"/><text x="886" y="456" text-anchor="end">Giganti del Vento</text></g>
-<g class="tappa a" data-id="luogo-fantasmi" data-nome="Città dei fantasmi" data-testo="Nel Paese della Mala Genìa, circondata dal Nulla: il covo di Mork." data-esiste="0" data-dal="9" data-al="12" data-rinasce="99" aria-label="Città dei fantasmi"><circle class="punto" cx="870" cy="220" r="8"/><text x="856" y="226" text-anchor="end">Città dei fantasmi</text></g>
-<g class="tappa a" data-id="luogo-montagna" data-nome="Montagna Vagante" data-testo="Non sta mai ferma. In cima, il Vecchio scrive tutto ciò che accade." data-esiste="12" data-dal="12" data-al="12" data-rinasce="99" aria-label="Montagna Vagante"><circle class="punto" cx="640" cy="85" r="8"/><text x="654" y="91">Montagna Vagante</text></g>
-<g class="tappa b" data-id="luogo-perelun" data-nome="Perelun, il Bosco Notturno" data-testo="La prima creazione di Bastiano: una foresta di luce nata da un granello di sabbia." data-esiste="13" data-dal="13" data-al="99" data-rinasce="99" aria-label="Perelun, il Bosco Notturno"><circle class="punto" cx="330" cy="200" r="8"/><text x="344" y="206">Perelun, il Bosco Notturno</text></g>
-<g class="tappa b" data-id="luogo-goab" data-nome="Goab e Graogramàn" data-testo="Il Deserto Colorato e il suo signore, il leone che muore ogni notte perché il bosco possa vivere." data-esiste="14" data-dal="14" data-al="99" data-rinasce="99" aria-label="Goab e Graogramàn"><circle class="punto" cx="230" cy="300" r="8"/><text x="244" y="306">Goab e Graogramàn</text></g>
-<g class="tappa b" data-id="luogo-tempio" data-nome="Tempio delle Mille Porte" data-testo="Un labirinto di porte da cui si esce solo seguendo un desiderio." data-esiste="15" data-dal="15" data-al="99" data-rinasce="99" aria-label="Tempio delle Mille Porte"><circle class="punto" cx="330" cy="430" r="8"/><text x="344" y="436">Tempio delle Mille Porte</text></g>
-<g class="tappa b" data-id="luogo-amarganta" data-nome="Amarganta e il Lago di Muru" data-testo="La città d&#x27;argento, il torneo degli eroi, le lacrime degli Acharai." data-esiste="16" data-dal="16" data-al="99" data-rinasce="99" aria-label="Amarganta e il Lago di Muru"><circle class="punto" cx="470" cy="490" r="8"/><text x="484" y="496">Amarganta e il Lago di Muru</text></g>
-<g class="tappa b" data-id="luogo-horok" data-nome="Horok, la Mano che vede" data-testo="Il castello a forma di mano della maga Xayide." data-esiste="20" data-dal="20" data-al="99" data-rinasce="99" aria-label="Horok, la Mano che vede"><circle class="punto" cx="640" cy="520" r="8"/><text x="654" y="526">Horok, la Mano che vede</text></g>
-<g class="tappa b" data-id="luogo-monastero" data-nome="Monastero delle Stelle" data-testo="Il rifugio dei monaci sapienti, dove Atreiu tenta di prendere AURYN." data-esiste="21" data-dal="21" data-al="99" data-rinasce="99" aria-label="Monastero delle Stelle"><circle class="punto" cx="800" cy="385" r="8"/><text x="786" y="391" text-anchor="end">Monastero delle Stelle</text></g>
-<g class="tappa b" data-id="luogo-imperatori" data-nome="Città degli Imperatori" data-testo="Il destino di chi ha speso tutti i ricordi." data-esiste="23" data-dal="23" data-al="99" data-rinasce="99" aria-label="Città degli Imperatori"><circle class="punto" cx="760" cy="165" r="8"/><text x="774" y="171">Città degli Imperatori</text></g>
-<g class="tappa b" data-id="luogo-nebbie" data-nome="Mare delle Nebbie" data-testo="Lo attraversano in silenzio gli Yskalnari, che pensano come un solo essere." data-esiste="24" data-dal="24" data-al="99" data-rinasce="99" aria-label="Mare delle Nebbie"><circle class="punto" cx="560" cy="205" r="8"/><text x="574" y="211">Mare delle Nebbie</text></g>
-<g class="tappa b" data-id="luogo-casa" data-nome="Casa che Muta" data-testo="La casa che cambia forma, dove Donna Aiuola accudisce Bastiano." data-esiste="24" data-dal="24" data-al="99" data-rinasce="99" aria-label="Casa che Muta"><circle class="punto" cx="440" cy="110" r="8"/><text x="454" y="116">Casa che Muta</text></g>
-<g class="tappa b" data-id="luogo-minroud" data-nome="Minroud" data-testo="La Miniera delle Immagini, sotto una pianura di neve: i sogni dimenticati degli uomini." data-esiste="25" data-dal="25" data-al="99" data-rinasce="99" aria-label="Minroud"><circle class="punto" cx="290" cy="85" r="8"/><text x="304" y="91">Minroud</text></g>
-<g class="tappa b" data-id="luogo-acque" data-nome="Acque della Vita" data-testo="Al confine di Fantàsia, custodite dai due serpenti di AURYN. Da qui si torna a casa." data-esiste="26" data-dal="26" data-al="99" data-rinasce="99" aria-label="Acque della Vita"><circle class="punto" cx="85" cy="265" r="8"/><text x="99" y="271">Acque della Vita</text></g>
+<path class="via atreiu" data-cap="6" data-fine="12" d="M500 340 Q329 388 210 520"/>
+<path class="via atreiu" data-cap="7" data-fine="12" d="M210 520 Q289 544 330 615"/>
+<path class="via atreiu" data-cap="8" data-fine="12" d="M330 615 Q467 647 600 600"/>
+<path class="via atreiu" data-cap="9" data-fine="12" d="M600 600 Q689 532 800 520"/>
+<path class="via atreiu" data-cap="10" data-fine="12" d="M800 520 Q873 433 870 320"/>
+<path class="via atreiu" data-cap="11" data-fine="12" d="M870 320 Q803 248 790 150"/>
+<path class="via atreiu" data-cap="12" data-fine="12" d="M790 150 Q612 195 500 340"/>
+<g class="tappa a" data-id="luogo-bosco" data-nome="Il bosco dei messaggeri" data-testo="Qui, di notte, Mordiroccia, Teeny Weeny e il cavaliere del pipistrello si scambiano la notizia: il Nulla." data-esiste="0" data-dal="4" data-al="11" data-rinasce="14" aria-label="Il bosco dei messaggeri"><circle class="punto" cx="170" cy="150" r="8"/><text x="184" y="156">Il bosco dei messaggeri</text></g>
+<g class="tappa a" data-id="luogo-torre" data-nome="Torre d&#x27;Avorio" data-testo="Il centro di Fantàsia, un fiore di vetro dove l&#x27;Imperatrice Bambina è malata. Da qui Atreyu parte, e qui torna." data-esiste="0" data-dal="5" data-al="13" data-rinasce="14" aria-label="Torre d&#x27;Avorio"><circle class="punto" cx="500" cy="340" r="8"/><text x="514" y="346">Torre d&#x27;Avorio</text></g>
+<g class="tappa a" data-id="luogo-paludi" data-nome="Paludi della Tristezza" data-testo="Chi si lascia prendere dalla tristezza affonda. Qui Artax si ferma e sprofonda." data-esiste="0" data-dal="6" data-al="11" data-rinasce="14" aria-label="Paludi della Tristezza"><circle class="punto" cx="210" cy="520" r="8"/><text x="224" y="526">Paludi della Tristezza</text></g>
+<g class="tappa a" data-id="luogo-morla" data-nome="Il guscio di Morla" data-testo="Una montagna in mezzo alla palude: è la vecchia tartaruga, che non si interessa più di niente." data-esiste="0" data-dal="7" data-al="11" data-rinasce="14" aria-label="Il guscio di Morla"><circle class="punto" cx="330" cy="615" r="8"/><text x="344" y="621">Il guscio di Morla</text></g>
+<g class="tappa a" data-id="luogo-engywook" data-nome="L&#x27;osservatorio di Engywook" data-testo="La casa dei due gnomi, con il telescopio puntato sulle porte dell&#x27;Oracolo." data-esiste="0" data-dal="8" data-al="9" data-rinasce="14" aria-label="L&#x27;osservatorio di Engywook"><circle class="punto" cx="600" cy="600" r="8"/><text x="614" y="606">L&#x27;osservatorio di Engywook</text></g>
+<g class="tappa a" data-id="luogo-oracolo" data-nome="Le porte dell&#x27;Oracolo del Sud" data-testo="Le sfingi, lo Specchio Magico, le statue che parlano. Poco dopo, il Nulla arriva anche qui." data-esiste="0" data-dal="9" data-al="9" data-rinasce="14" aria-label="Le porte dell&#x27;Oracolo del Sud"><circle class="punto" cx="800" cy="520" r="8"/><text x="786" y="526" text-anchor="end">Le porte dell&#x27;Oracolo del Sud</text></g>
+<g class="tappa a" data-id="luogo-riva" data-nome="La riva della caduta" data-testo="Dove Atreyu si risveglia dopo essere caduto da Falkor, solo e senza Auryn." data-esiste="0" data-dal="10" data-al="11" data-rinasce="14" aria-label="La riva della caduta"><circle class="punto" cx="870" cy="320" r="8"/><text x="856" y="326" text-anchor="end">La riva della caduta</text></g>
+<g class="tappa a" data-id="luogo-rovine" data-nome="Le rovine di Gmork" data-testo="Rovine circondate dal Nulla, con dipinti che sembrano raccontare il viaggio di Atreyu. Qui aspetta Gmork." data-esiste="0" data-dal="11" data-al="11" data-rinasce="14" aria-label="Le rovine di Gmork"><circle class="punto" cx="790" cy="150" r="8"/><text x="776" y="156" text-anchor="end">Le rovine di Gmork</text></g>
 <g class="velo" filter="url(#sfuma)" aria-hidden="true">
 <circle class="macchia" cx="230" cy="40" r="0" data-r0="15" data-r1="210"/>
 <circle class="macchia" cx="990" cy="40" r="0" data-r0="0" data-r1="260"/>
 <circle class="macchia" cx="20" cy="660" r="0" data-r0="0" data-r1="230"/>
 <circle class="macchia" cx="990" cy="660" r="0" data-r0="0" data-r1="240"/>
-<circle class="macchia" cx="620" cy="470" r="0" data-r0="0" data-r1="120"/>
-<circle class="macchia" cx="350" cy="520" r="0" data-r0="0" data-r1="110"/>
-<circle class="macchia" cx="720" cy="280" r="0" data-r0="0" data-r1="130"/>
-<circle class="macchia" cx="330" cy="300" r="0" data-r0="0" data-r1="100"/>
-<circle class="macchia" cx="40" cy="230" r="0" data-r0="0" data-r1="120"/>
-<circle class="macchia" cx="600" cy="150" r="0" data-r0="0" data-r1="120"/>
+<circle class="macchia" cx="680" cy="420" r="0" data-r0="0" data-r1="110"/>
+<circle class="macchia" cx="420" cy="470" r="0" data-r0="0" data-r1="100"/>
+<circle class="macchia" cx="650" cy="250" r="0" data-r0="0" data-r1="120"/>
+<circle class="macchia" cx="330" cy="300" r="0" data-r0="0" data-r1="110"/>
+<circle class="macchia" cx="40" cy="330" r="0" data-r0="0" data-r1="130"/>
+<circle class="macchia" cx="450" cy="120" r="0" data-r0="0" data-r1="130"/>
 <rect class="buio" x="-40" y="-40" width="1080" height="760" style="opacity:0"/></g>
 <circle class="granello" cx="500" cy="340" r="4" style="opacity:0"/>
 </svg><div class="scheda-luogo" aria-live="polite" hidden></div></div>
-<div class="atlante-comandi" hidden><label for="cursore-atlante">Sposta il segnalibro: Fantàsia capitolo per capitolo</label><input id="cursore-atlante" type="range" min="0" max="27" step="1" value="27"><p class="atlante-stato" aria-live="polite"></p></div>
-<script type="application/json" id="dati-atlante">{"stati": ["Bastiano apre il libro. Fantàsia c'è ancora tutta, ma ha già cominciato a sparire.", "Nel Bosco Frusciante i messaggeri si scambiano la notizia: in ogni regione si apre il Nulla.", "Dalla Torre d'Avorio, Cairone porta AURYN ad Atreiu, nel Mare Erboso.", "Atreiu attraversa le Paludi della Tristezza fino a Morla. Artax non ce la fa.", "Nel Profondo Abisso, il morso di Ygramul trasporta Atreiu e Fùcur verso sud.", "Ai piedi dell'Oracolo Meridionale, i Bisolitari curano i due feriti.", "Le tre porte magiche. Nello specchio, Atreiu vede Bastiano.", "Uyulala rivela il rimedio, poi il Nulla inghiotte l'Oracolo.", "Ai margini del mondo, i Giganti del Vento. Atreiu cade e perde AURYN.", "Nella città dei fantasmi, circondata dal Nulla, Mork spiega che cosa sta succedendo.", "Il volo verso il centro. Dall'alto, intere regioni sono sparite.", "Alla Torre d'Avorio, l'Infanta aspetta il figlio d'uomo.", "Il Vecchio legge la storia da capo. Bastiano grida il nome. Di Fantàsia resta un granello di sabbia.", "Dal granello nasce Perelun, il Bosco Notturno. Comincia la nuova Fantàsia.", "Il bosco si apre sul deserto di Goab.", "Graogramàn: ogni notte il deserto muore e torna il bosco.", "Attraverso il Tempio delle Mille Porte, fino ad Amarganta, la città d'argento.", "Per l'eroe Inrico, Bastiano inventa il drago Smarg.", "Sotto il Lago di Muru, gli Acharai diventano Uzzolini.", "La compagnia si mette in viaggio verso la Torre d'Avorio.", "Horok, la Mano che vede, e la maga Xayide.", "Il Monastero delle Stelle. Atreiu tenta di prendere AURYN.", "Battaglia alla Torre d'Avorio. Bastiano ferisce Atreiu.", "La Città degli Imperatori, dove finisce chi ha speso tutti i ricordi.", "Il Mare delle Nebbie, poi la Casa che Muta di Donna Aiuola.", "Minroud, la Miniera delle Immagini, sotto la neve.", "Le Acque della Vita, al confine di Fantàsia. Bastiano torna a casa.", "Tutto il libro insieme: in verde il viaggio di Atreiu, in rosso quello di Bastiano."]}</script>
+<div class="atlante-comandi" hidden><label for="cursore-atlante">Scorri la pellicola: Fantàsia scena per scena</label><input id="cursore-atlante" type="range" min="1" max="15" step="1" value="15"><p class="atlante-stato" aria-live="polite"></p></div>
+<script type="application/json" id="dati-atlante">{"stati": ["", "Il mondo reale. Fantàsia non si vede ancora, ma c'è, intera.", "Coreander parla di un libro «non sicuro». Fantàsia aspetta tra le sue pagine.", "In soffitta, Bastian apre il libro.", "Nel bosco i messaggeri si scambiano la notizia: il Nulla si è aperto ovunque.", "Alla Torre d'Avorio, Cairon affida Auryn ad Atreyu.", "Le Paludi della Tristezza. Artax non ce la fa.", "Morla, nel suo guscio in mezzo alla palude, parla dell'Oracolo del Sud.", "Falkor porta Atreyu da Engywook e Urgl, davanti alle porte.", "Le sfingi, lo Specchio Magico, l'Oracolo. Il Nulla arriva anche qui.", "In volo, il Nulla scaraventa Atreyu giù da Falkor.", "Nelle rovine circondate dal Nulla, Gmork aspetta.", "Di Fantàsia restano frammenti nel vuoto. Atreyu arriva alla Torre.", "Bastian grida il nome. Buio. Resta un granello di sabbia.", "Fantàsia rinasce dai desideri di Bastian.", "Tutto il film insieme: il viaggio di Atreyu, dalla Torre alla Torre."], "tutto": 15, "nulla": [4, 12], "buio": [13], "granello": [13], "etichette": ["", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "∞"], "nomi": ["", "Scena 1", "Scena 2", "Scena 3", "Scena 4", "Scena 5", "Scena 6", "Scena 7", "Scena 8", "Scena 9", "Scena 10", "Scena 11", "Scena 12", "Scena 13", "Scena 14", "Tutto il film"]}</script>
 
-  <p class="nota">Sposta il segnalibro per seguire il libro capitolo per capitolo. Nella prima
-  parte il Nulla allarga le sue macchie bianche, finché alla lettera L di Fantàsia resta solo un
-  granello di sabbia. Dalla M in poi i luoghi riappaiono, perché Bastiano li fa nascere o li
-  incontra. Tocca una tappa per leggerne la scheda.</p>
+  <p class="nota">Scorri la pellicola per seguire il film scena per scena. Dalla quarta scena il
+  Nulla allarga le sue macchie bianche; alla tredicesima, quando Bastian grida il nome, di Fantàsia
+  resta solo un granello di sabbia. All'ultima scena tutto ritorna. Tocca una tappa per leggerne
+  la scheda.</p>
 
-  <h2>Due viaggi opposti</h2>
-  <p>Il viaggio di <span class="verde">Atreiu</span> va dal centro alla periferia e torna al
-  centro: parte dalla Torre d'Avorio, gira per tutta Fantàsia in cerca dei suoi confini, e
-  scopre che non ci sono. È un cerchio, come AURYN.</p>
-  <p>Il viaggio di <span class="rosso">Bastiano</span> ha la forma opposta. Parte dal centro di
-  una Fantàsia nuova e si allontana sempre di più, desiderio dopo desiderio, verso il bordo: le
-  Acque della Vita, l'unico luogo da cui si può uscire. Atreiu cerca un confine che non esiste;
-  Bastiano deve trovarne uno per tornare a casa.</p>
-  <p>In mezzo, la Torre d'Avorio: lì Atreiu arriva sconfitto e scopre di aver vinto; lì Bastiano
-  arriva da vincitore e commette il suo errore peggiore.</p>
+  <h2>Un viaggio a cerchio</h2>
+  <p>Atreyu parte dalla <span class="verde">Torre d'Avorio</span> e ci torna. In mezzo attraversa
+  una Fantàsia sempre più vuota: le paludi, la montagna di Morla, le porte dell'Oracolo, la riva dove
+  cade, le rovine dove lo aspetta Gmork. Ogni tappa gli toglie qualcosa: il cavallo, la speranza,
+  Auryn, la certezza di essere l'eroe. Quando torna alla Torre crede di aver fallito.</p>
+  <p>Ma il viaggio aveva un altro scopo, che lui non poteva vedere. Ogni tappa ha portato la storia
+  un po' più vicino al ragazzo che la sta leggendo. Il cerchio di Atreyu, come quello dei due
+  serpenti di Auryn, si chiude solo quando qualcuno, da fuori, ci entra.</p>
+  <p>La mappa del film è più piccola di quella del romanzo: molti luoghi del libro, dal Profondo
+  Abisso alla città dei fantasmi, sono stati tagliati o fusi insieme. Per la Fantàsia di Ende, con
+  il viaggio di Bastiano nella seconda metà, vedi l'<a href="atlante-libro.html">atlante del
+  romanzo</a>.</p>
 
   <h2>Le tappe</h2>
 <ul class="luoghi">
-<li id="luogo-bosco"><b>Bosco Frusciante</b> — Qui si incontrano i quattro messaggeri, e qui il Nulla si mostra per la prima volta. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/a.html" title="Capitolo I: Fantàsia in pericolo">A</a></span></li>
-<li id="luogo-torre"><b>Torre d&#x27;Avorio</b> — Il centro di Fantàsia, dimora dell&#x27;Infanta, in mezzo a un giardino a labirinto. Nella seconda parte vi si combatte la battaglia tra Bastiano e Atreiu. <small>(entrambi i viaggi)</small> <span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a> <a href="capitoli/j.html" title="Capitolo X: Il volo verso la Torre d&#x27;Avorio">J</a> <a href="capitoli/k.html" title="Capitolo XI: L&#x27;Infanta Imperatrice">K</a> <a href="capitoli/s.html" title="Capitolo XIX: I compagni di strada">S</a> <a href="capitoli/v.html" title="Capitolo XXII: La battaglia della Torre d&#x27;Avorio">V</a></span></li>
-<li id="luogo-mare-erboso"><b>Mare Erboso</b> — La prateria dei Pelleverde, il popolo di Atreiu, dove pascolano i bufali di porpora. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/b.html" title="Capitolo II: La chiamata di Atreiu">B</a></span></li>
-<li id="luogo-paludi"><b>Paludi della Tristezza</b> — Chi le attraversa perde la voglia di andare avanti. Qui affonda Artax; qui sorge il Monte Corno, il guscio di Morla. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/c.html" title="Capitolo III: La vecchissima Morla">C</a></span></li>
-<li id="luogo-abisso"><b>Profondo Abisso</b> — La gola senza fondo dove Ygramul tende la sua tela e Atreiu trova Fùcur. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/d.html" title="Capitolo IV: Ygramul, Le Molte">D</a></span></li>
-<li id="luogo-oracolo"><b>Oracolo Meridionale</b> — Le tre porte magiche e la Voce del Silenzio. Vicino vivono i Bisolitari. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/e.html" title="Capitolo V: I Bisolitari">E</a> <a href="capitoli/f.html" title="Capitolo VI: Le tre Porte Magiche">F</a> <a href="capitoli/g.html" title="Capitolo VII: La Voce del Silenzio">G</a></span></li>
-<li id="luogo-giganti"><b>Giganti del Vento</b> — Ai margini del mondo, che non ha margini: la tempesta in cui Atreiu perde AURYN. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/h.html" title="Capitolo VIII: Il Paese della Mala Genìa">H</a></span></li>
-<li id="luogo-fantasmi"><b>Città dei fantasmi</b> — Nel Paese della Mala Genìa, circondata dal Nulla: il covo di Mork. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/h.html" title="Capitolo VIII: Il Paese della Mala Genìa">H</a> <a href="capitoli/i.html" title="Capitolo IX: La città dei fantasmi">I</a></span></li>
-<li id="luogo-montagna"><b>Montagna Vagante</b> — Non sta mai ferma. In cima, il Vecchio scrive tutto ciò che accade. <small>(il viaggio di Atreiu)</small> <span class="cap">Capitoli: <a href="capitoli/l.html" title="Capitolo XII: Il Vecchio della Montagna Vagante">L</a></span></li>
-<li id="luogo-perelun"><b>Perelun, il Bosco Notturno</b> — La prima creazione di Bastiano: una foresta di luce nata da un granello di sabbia. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/m.html" title="Capitolo XIII: Perelun, il Bosco Notturno">M</a> <a href="capitoli/n.html" title="Capitolo XIV: Goab, il Deserto Colorato">N</a> <a href="capitoli/o.html" title="Capitolo XV: Graogramàn la Morte Multicolore">O</a></span></li>
-<li id="luogo-goab"><b>Goab e Graogramàn</b> — Il Deserto Colorato e il suo signore, il leone che muore ogni notte perché il bosco possa vivere. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/n.html" title="Capitolo XIV: Goab, il Deserto Colorato">N</a> <a href="capitoli/o.html" title="Capitolo XV: Graogramàn la Morte Multicolore">O</a></span></li>
-<li id="luogo-tempio"><b>Tempio delle Mille Porte</b> — Un labirinto di porte da cui si esce solo seguendo un desiderio. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/o.html" title="Capitolo XV: Graogramàn la Morte Multicolore">O</a> <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a></span></li>
-<li id="luogo-amarganta"><b>Amarganta e il Lago di Muru</b> — La città d&#x27;argento, il torneo degli eroi, le lacrime degli Acharai. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/p.html" title="Capitolo XVI: Amarganta la Città d&#x27;Argento">P</a> <a href="capitoli/q.html" title="Capitolo XVII: Un drago per l&#x27;Eroe Inrico">Q</a> <a href="capitoli/r.html" title="Capitolo XVIII: Gli Acharai">R</a></span></li>
-<li id="luogo-horok"><b>Horok, la Mano che vede</b> — Il castello a forma di mano della maga Xayide. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/t.html" title="Capitolo XX: La Mano che vede">T</a></span></li>
-<li id="luogo-monastero"><b>Monastero delle Stelle</b> — Il rifugio dei monaci sapienti, dove Atreiu tenta di prendere AURYN. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/u.html" title="Capitolo XXI: Il Monastero delle Stelle">U</a></span></li>
-<li id="luogo-imperatori"><b>Città degli Imperatori</b> — Il destino di chi ha speso tutti i ricordi. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/w.html" title="Capitolo XXIII: La Città degli Imperatori">W</a></span></li>
-<li id="luogo-nebbie"><b>Mare delle Nebbie</b> — Lo attraversano in silenzio gli Yskalnari, che pensano come un solo essere. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/x.html" title="Capitolo XXIV: Donna Aiuola">X</a></span></li>
-<li id="luogo-casa"><b>Casa che Muta</b> — La casa che cambia forma, dove Donna Aiuola accudisce Bastiano. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/x.html" title="Capitolo XXIV: Donna Aiuola">X</a></span></li>
-<li id="luogo-minroud"><b>Minroud</b> — La Miniera delle Immagini, sotto una pianura di neve: i sogni dimenticati degli uomini. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/y.html" title="Capitolo XXV: La Miniera delle Immagini">Y</a></span></li>
-<li id="luogo-acque"><b>Acque della Vita</b> — Al confine di Fantàsia, custodite dai due serpenti di AURYN. Da qui si torna a casa. <small>(il viaggio di Bastiano)</small> <span class="cap">Capitoli: <a href="capitoli/z.html" title="Capitolo XXVI: Le Acque della Vita">Z</a></span></li>
+<li id="luogo-bosco"><b>Il bosco dei messaggeri</b> — Qui, di notte, Mordiroccia, Teeny Weeny e il cavaliere del pipistrello si scambiano la notizia: il Nulla. <span class="cap scn">Scene: <a href="scene/04.html" title="Scena 4: I messaggeri">4</a></span></li>
+<li id="luogo-torre"><b>Torre d&#x27;Avorio</b> — Il centro di Fantàsia, un fiore di vetro dove l&#x27;Imperatrice Bambina è malata. Da qui Atreyu parte, e qui torna. <span class="cap scn">Scene: <a href="scene/05.html" title="Scena 5: La Torre d&#x27;Avorio">5</a> <a href="scene/12.html" title="Scena 12: Alla Torre, tra i frammenti">12</a> <a href="scene/13.html" title="Scena 13: Il nome">13</a> <a href="scene/14.html" title="Scena 14: Un granello di sabbia">14</a></span></li>
+<li id="luogo-paludi"><b>Paludi della Tristezza</b> — Chi si lascia prendere dalla tristezza affonda. Qui Artax si ferma e sprofonda. <span class="cap scn">Scene: <a href="scene/06.html" title="Scena 6: Le Paludi della Tristezza">6</a></span></li>
+<li id="luogo-morla"><b>Il guscio di Morla</b> — Una montagna in mezzo alla palude: è la vecchia tartaruga, che non si interessa più di niente. <span class="cap scn">Scene: <a href="scene/07.html" title="Scena 7: Morla">7</a></span></li>
+<li id="luogo-engywook"><b>L&#x27;osservatorio di Engywook</b> — La casa dei due gnomi, con il telescopio puntato sulle porte dell&#x27;Oracolo. <span class="cap scn">Scene: <a href="scene/08.html" title="Scena 8: Falkor, Engywook e Urgl">8</a></span></li>
+<li id="luogo-oracolo"><b>Le porte dell&#x27;Oracolo del Sud</b> — Le sfingi, lo Specchio Magico, le statue che parlano. Poco dopo, il Nulla arriva anche qui. <span class="cap scn">Scene: <a href="scene/09.html" title="Scena 9: Le porte dell&#x27;Oracolo del Sud">9</a></span></li>
+<li id="luogo-riva"><b>La riva della caduta</b> — Dove Atreyu si risveglia dopo essere caduto da Falkor, solo e senza Auryn. <span class="cap scn">Scene: <a href="scene/10.html" title="Scena 10: Il volo e la caduta">10</a></span></li>
+<li id="luogo-rovine"><b>Le rovine di Gmork</b> — Rovine circondate dal Nulla, con dipinti che sembrano raccontare il viaggio di Atreyu. Qui aspetta Gmork. <span class="cap scn">Scene: <a href="scene/11.html" title="Scena 11: Gmork">11</a></span></li>
 </ul>
 </main>
 
@@ -161,6 +124,6 @@
   <p>Testi e disegni originali di questo sito, che non riproduce immagini del film. Le brevi citazioni sono riportate a scopo di commento.</p>
   <p><a href="#inizio">Torna all'inizio della pagina</a></p>
 </footer>
-<script src="assets/storia.js?v=6" defer></script>
+<script src="assets/storia.js?v=7" defer></script>
 </body>
 </html>
