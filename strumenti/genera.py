@@ -16,7 +16,7 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 SORGENTI = RADICE / "sorgenti"
-VERSIONE = "7"  # da aumentare quando cambiano style.css o storia.js
+VERSIONE = "8"  # da aumentare quando cambiano style.css o storia.js
 
 TITOLO_SITO = "La storia infinita"
 
@@ -874,7 +874,7 @@ def genera_scene():
             percorso=f"scene/{slug}.html", titolo=f"Scena {int(slug)}: {titolo}",
             descrizione=desc, corpo=corpo, sezione="scene")))
     corpo = f"""  <h1>Il film, scena per scena</h1>
-  <p class="sommario">Novantaquattro minuti, quattordici momenti. Il racconto segue il montaggio del
+  <p class="sommario">Un'ora e mezza, quattordici momenti. Il racconto segue il montaggio del
   film: Bastian nella soffitta in rosso, Fantàsia in verde, come i due inchiostri del romanzo.</p>
   <div class="largo">{griglia_scene("../")}</div>
   <p class="nota">Le scene sono raggruppate per comodità di lettura e non corrispondono ai capitoli del
