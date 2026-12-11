@@ -16,7 +16,7 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 SORGENTI = RADICE / "sorgenti"
-VERSIONE = "5"  # da aumentare quando cambiano style.css o storia.js
+VERSIONE = "6"  # da aumentare quando cambiano style.css o storia.js
 
 TITOLO_SITO = "La storia infinita"
 
@@ -144,6 +144,8 @@ PAGINE = [
      "Il successo del film, la canzone di Limahl, i seguiti del 1990 e del 1994, Stranger Things, e il culto di una generazione."),
     ("libro.html", "libro", "Il libro di Michael Ende",
      "Il romanzo da cui è tratto il film: i 26 capitoli dalla A alla Z, la seconda parte che il film non racconta, i desideri di Bastiano, l'autore."),
+    ("personaggi-libro.html", "libro", "I personaggi del romanzo",
+     "I personaggi del romanzo di Michael Ende con i nomi della traduzione italiana: Bastiano, Atreiu, Fùcur, l'Infanta Imperatrice, Xayide, il Vecchio della Montagna Vagante."),
     ("desideri.html", "libro", "La via dei desideri",
      "Nel romanzo ogni desiderio di Bastiano in Fantàsia costa un ricordo del mondo degli uomini: i desideri, uno per uno, e i ricordi che si portano via."),
     ("ende.html", "libro", "Michael Ende",
@@ -556,6 +558,16 @@ def rimandi(lettere, su=""):
     return '<span class="cap">Capitoli: ' + " ".join(link) + "</span>"
 
 
+def rimandi_scene(numeri, su=""):
+    """{{SCENA:1 4 9}} diventa una riga di collegamenti alle scene del film."""
+    per_num = {int(sc[0]): sc for sc in SCENE}
+    link = []
+    for n in numeri.split():
+        sc = per_num[int(n)]
+        link.append(f'<a href="{su}scene/{sc[0]}.html" title="Scena {int(n)}: {html.escape(sc[1])}">{int(n)}</a>')
+    return '<span class="cap scn">Scene: ' + " ".join(link) + "</span>"
+
+
 def sostituisci(testo, su=""):
     testo = testo.replace("{{ALFABETO}}", griglia_alfabeto(su))
     testo = testo.replace("{{SCENE}}", griglia_scene(su))
@@ -564,6 +576,7 @@ def sostituisci(testo, su=""):
     testo = testo.replace("{{LUOGHI}}", elenco_luoghi(su))
     testo = testo.replace("{{SU}}", su)
     testo = re.sub(r"\{\{CAP:([0a-z ]+)\}\}", lambda m: rimandi(m.group(1), su), testo)
+    testo = re.sub(r"\{\{SCENA:([0-9 ]+)\}\}", lambda m: rimandi_scene(m.group(1), su), testo)
     testo = re.sub(r"\{\{CAPOLETTERA:(\w)(?::(\w+))?\}\}",
                    lambda m: capolettera(m.group(1), m.group(2) or ""), testo)
     return testo

@@ -738,3 +738,5 @@ details.domande li { margin-bottom: 0.4rem; }
   .confronto.cast td.film::before { content: "Interprete: "; }
   .confronto.cast td.libro::before { content: "Voce italiana: "; font-style: normal; }
 }
+.scheda .cap.scn a { font-family: var(--serif); font-size: 1rem; display: inline-block; min-width: 1.5em; text-align: center; border: 1px solid var(--riga); border-radius: 3px; margin: 0 0.1rem 0.2rem 0; padding: 0 0.15rem; }
+.scheda .cap.scn { display: block; }
