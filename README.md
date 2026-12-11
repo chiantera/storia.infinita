@@ -1,24 +1,33 @@
 # La storia infinita
 
-Una guida in italiano alla *Storia infinita* di Michael Ende (*Die unendliche Geschichte*, 1979):
-i ventisei capitoli dalla A alla Z, i personaggi, un atlante di Fantàsia che cambia capitolo per
-capitolo, la via dei desideri di Bastiano, i temi, l'autore e la fortuna dell'opera.
+Una guida in italiano alla *Storia infinita*, il film di Wolfgang Petersen del 1984
+(*The NeverEnding Story*), con una sezione dedicata al romanzo di Michael Ende da cui è tratto
+(*Die unendliche Geschichte*, 1979): le quattordici scene del film, i personaggi con interpreti
+e voci italiane, un atlante di Fantàsia scena per scena, i temi, il set, le differenze con il
+libro, e per il romanzo i ventisei capitoli dalla A alla Z.
 
 Come la prima edizione del romanzo, il sito è «stampato» con due inchiostri: **rosso** per il
-mondo degli uomini (la soffitta di Bastiano), **verde acqua** per Fantàsia. Ogni capitolo si apre
-con una capolettera gotica incorniciata, e dopo la Z la storia ricomincia dalla porta a vetri.
+mondo reale (la soffitta di Bastian), **verde acqua** per Fantàsia.
 
 ## Che cosa c'è
 
-- `index.html`: la porta a vetri della libreria, AURYN, l'alfabeto dei capitoli
-- `capitoli/`: introduzione e capitoli A–Z, con riassunto, analisi e domande per discutere;
-  nei capitoli della prima parte si può evidenziare un mondo solo
-- `personaggi.html`: schede con ricerca e filtri, rimandi ai capitoli
-- `atlante.html`: mappa immaginaria con un cursore capitolo per capitolo (il Nulla avanza,
-  alla L resta un granello di sabbia, dalla M Fantàsia rinasce)
-- `desideri.html`: i desideri di Bastiano e i ricordi che costano, con un pannello che si
-  svuota mentre si scorre
-- `temi.html`, `ende.html`, `eredita.html`, `404.html` (la pagina inghiottita dal Nulla)
+Il film:
+
+- `index.html`: la prima pagina, con AURYN e le scene
+- `scene/`: le quattordici scene, ognuna con un riquadro «Nel libro»; in ogni scena si può
+  evidenziare un mondo solo
+- `personaggi.html`: schede con interpreti, voci italiane, nomi del romanzo, ricerca e filtri
+- `atlante.html`: mappa immaginaria con un cursore scena per scena (il Nulla avanza, alla
+  scena 13 resta un granello di sabbia, alla 14 Fantàsia rinasce)
+- `temi.html`, `film-e-libro.html`, `dietro-le-quinte.html`, `eredita.html`
+- `404.html`: la pagina inghiottita dal Nulla
+
+Il libro (`libro.html` e le pagine collegate):
+
+- `capitoli/`: introduzione e capitoli A–Z, con riassunto, analisi e domande per discutere
+- `personaggi-libro.html`, `atlante-libro.html`, `temi-libro.html`
+- `desideri.html`: i desideri di Bastiano e i ricordi che costano
+- `ende.html`: l'autore
 
 ## Come è fatto
 
@@ -28,8 +37,8 @@ licenza SIL OFL, sono inclusi in `assets/fonts/`: Alegreya e Alegreya SC per il 
 UnifrakturMaguntia per le capilettera. Tema chiaro, scuro o come il sistema.
 
 Le pagine sono generate da `strumenti/genera.py` (Python 3, nessuna dipendenza) a partire dai
-frammenti in `sorgenti/`: i testi dei capitoli in `sorgenti/capitoli/`, le altre pagine in
-`sorgenti/pagine/`. Testata, navigazione, alfabeto, capilettera, AURYN e atlante sono costruiti
+frammenti in `sorgenti/`: le scene del film in `sorgenti/scene/`, i capitoli del libro in
+`sorgenti/capitoli/`, le altre pagine in `sorgenti/pagine/`. Testata, navigazione, pellicola delle scene, alfabeto, capilettera, AURYN e atlanti sono costruiti
 dallo script. Dopo una modifica:
 
 ```sh
@@ -55,7 +64,7 @@ sito su GitHub Pages a ogni push su `main`. Va abilitato una volta sola:
 
 ## Testi
 
-Tutti i testi sono originali. Il romanzo di Michael Ende è protetto dal diritto d'autore: il sito
+Tutti i testi sono originali. Il film e il romanzo sono protetti dal diritto d'autore: il sito
 ne riporta solo brevi citazioni a scopo di commento e i nomi della traduzione italiana di Amina
 Pandolfi (Longanesi, 1981). Nessuna immagine dei film o delle edizioni a stampa è riprodotta:
 AURYN, le cornici e la mappa sono disegni originali in SVG.
